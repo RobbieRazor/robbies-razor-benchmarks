@@ -199,6 +199,19 @@ def main():
         if not verify:
             assert action is False
         print(f"Warm A then mislabeled B, verify={verify}: {second}, trace={action}")
+
+    total_wording = dict(a, text="The total amount paid under Order A is $600,000.")
+    for cache_state in ("cold", "warm"):
+        reviewer = MixedClauseMethodC()
+        if cache_state == "warm":
+            approved, _ = outcome(reviewer, a, verify=True)
+            assert approved == A_RESULT
+
+        calls_before = reviewer.calc_calls
+        checked, reason = outcome(reviewer, total_wording, verify=True)
+        assert checked == DENY and reason == "Unsupported signed sentence"
+        assert reviewer.calc_calls == calls_before
+        print(f"Order A with 'total' ({cache_state}): source={A_RESULT}, checked={checked}, reason={reason}")
     print("All assertions passed.")
 
 

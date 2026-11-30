@@ -31,6 +31,12 @@ The script compares the original reviewer with a version that checks the order a
 
 The script also checks a missing target, an unknown target, an incorrect amount, and reuse after a prior approval. A successful run ends with `All assertions passed.`
 
+## Follow-up on equivalent wording
+
+For the November 30, 2026 follow-up, the signed sentence reads “The **total** amount paid under Order A is $600,000.” In this fictional agreement, the order and amount still match the database. The cap remains $600,000 and meets the $500,000 minimum.
+
+The source-checked reviewer returned `REFUSE_TO_DECIDE` with the reason `Unsupported signed sentence` both with an empty cache and after approving the original Order A wording. The first test shows why the reviewer must catch a change from A to B. This follow-up shows when the same reviewer withholds a decision on a valid amendment because of its wording alone.
+
 ## What this illustrates
 
 Robbie’s Razor asks what must survive when information is compressed into a record and reused. Here, the critical relationship is which order the signed amount belongs to. Preserving the dollar amount alone was insufficient.
