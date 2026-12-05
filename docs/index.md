@@ -871,6 +871,14 @@ Robbie George’s [Subtractive RSI proposal](https://www.robbiegeorgephotography
 - [Evidence reuse on structured records · v0.1.0](examples/subtractive-rsi-naturepedia/README.md) tests whether earlier errors can rule out later candidate policies. The updated filter tested 27 candidates, the frozen filter tested 30, and unpruned search tested 124. All reached the same final rule. Including exhaustive auditing and tracing reversed the CPU advantage.
 - [Wildlife photo review · v0.2.0](examples/subtractive-rsi-photo-review/README.md) compares review strategies on 55 published wildlife photographs. At 32 simulated source reviews, the updated and frozen filters each found eight possible revisions. Reviewing low-confidence identifications first within each batch found nine. Independent review of the identifications is pending.
 
+## Subtractive RSI in customer support
+
+[Which saved customer replies need to be reopened?](examples/subtractive-rsi-reply-review/README.md) tests a familiar decision. A retailer waives its receipt requirement. Which customers are still waiting for a reply that says “Please send your receipt”?
+
+Across eight fictional policy updates, 209 of 800 saved replies needed a correction. A filter that learned from an earlier return-window change missed all 34 corrections triggered by the receipt waiver. A follow-up that kept each lesson tied to the policy term that changed caught all 209 corrections on the same development cases. A hand-written filter that checked which terms each reply depended on also caught all 209 and reopened only 24 unaffected replies.
+
+When verification required recalculating every skipped reply, direct review used the least CPU. The study reports the initial misses separately from the repairs so readers can see which customers each method would have overlooked.
+
 ## Benchmark Overview
 
 [`../benchmarks/README.md`](../benchmarks/README.md)
