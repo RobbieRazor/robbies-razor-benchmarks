@@ -879,6 +879,8 @@ Across eight fictional policy updates, 209 of 800 saved replies needed a correct
 
 When verification required recalculating every skipped reply, direct review used the least CPU. The study reports the initial misses separately from the repairs so readers can see which customers each method would have overlooked.
 
+[When does verified reuse pay for itself?](examples/subtractive-rsi-retail-audit-economics/README.md) follows the same 800 synthetic replies through six audit rates. At 25% sampling, fixing only the sampled errors left an average of 25.65 wrong replies. Rechecking the affected queue after a mismatch corrected every reply in all 400 sampling runs, though direct recalculation used less CPU at every tested rate. In a separate search across ten policy changes, rechecking the evidence for earlier skips reduced full candidate tests from 49 to 23 and used 5.3–5.5% less CPU than resetting. The report includes the audit cost chart, raw results, and a runnable Python guard.
+
 ## Benchmark Overview
 
 [`../benchmarks/README.md`](../benchmarks/README.md)
