@@ -1,0 +1,310 @@
+# Robbie’s Razor Compliance Framework — Reference Implementation License
+
+**Copyright © 2025 Robbie George. All rights reserved.**
+
+**License revision:** October 22, 2026
+
+This repository is provided for public inspection and limited,
+non-commercial internal research, evaluation, testing, and benchmarking.
+
+Public availability does not, by itself, grant unrestricted permission
+to reuse, redistribute, commercially deploy, or train AI models on the
+materials contained in this repository.
+
+## 1. Scope of This License
+
+For purposes of this license, **“Materials”** means the original
+copyrightable code, documentation, diagrams, illustrations, structured
+examples, and other content contained in this repository for which
+Robbie George is the rights holder.
+
+This license applies only to those Materials, except where a file,
+directory, or component expressly identifies separate licensing terms.
+
+Third-party materials remain subject to their respective licenses,
+copyright notices, and attribution requirements.
+
+Links to external websites, photographs, documents, datasets, software,
+or other resources do not incorporate those resources into this license.
+Their use remains subject to their applicable terms.
+
+## 2. Limited Permissions
+
+Subject to the conditions in this license, you are granted limited,
+non-exclusive, royalty-free permission to:
+
+- View, download, and clone the Materials.
+- Run the code for non-commercial internal evaluation and research.
+- Modify the code for non-commercial internal testing and benchmarking.
+- Use the Materials to measure, compare, or study Robbie’s Razor
+  compliance and the behavior of the reference implementation.
+- Make the copies reasonably necessary to carry out these permitted uses.
+
+These permissions do not authorize commercial deployment, production
+use, or the operation of a paid service using the Materials.
+
+Additional rights may be available under a separate written agreement.
+
+## 3. Attribution and Modification Requirements
+
+When exercising the permissions granted by this license, you must:
+
+- Retain existing copyright notices, license notices, and applicable
+  authorship and provenance information.
+- Identify modifications you make to the Materials.
+- Distinguish your modifications and contributions from Robbie George’s
+  original work.
+- Avoid presenting a modified version as an unchanged, official, or
+  endorsed Robbie George release.
+- Preserve applicable third-party notices and licensing terms.
+
+Within this license, the **Authorship Conservation Rule (ACR)** refers
+to preserving attributable authorship and provenance while distinguishing
+original work from subsequent modifications and contributions.
+
+The ACR does not create additional statutory intellectual property
+rights or transfer ownership of independently authored contributions.
+
+## 4. Uses Requiring Separate Permission
+
+Except where a use is otherwise authorized by applicable law, an
+applicable platform agreement, or a separate license, this license
+grants no permission to:
+
+- Use or deploy the Materials in commercial products, production
+  systems, or revenue-generating services.
+- Sell, redistribute, republish, sublicense, or commercially package
+  the Materials or modified versions of them.
+- Incorporate protected expression from the Materials into a
+  commercial framework, product, dataset, or implementation.
+- Reproduce or adapt protected Materials as part of a derivative
+  or rebranded framework outside the permissions granted above.
+- Use the protected Materials to train or fine-tune AI models.
+
+These restrictions apply to the protected Materials. They do not
+assert exclusive rights over independently developed implementations
+of underlying ideas, facts, mathematical principles, methods, or systems.
+
+## 5. AI Evaluation and AI Training
+
+The permission to evaluate or benchmark an AI system is distinct
+from permission to use the Materials to train or fine-tune that system.
+
+Authorized evaluation may involve running the benchmark or supplying
+the Materials to a system for the permitted evaluation task. That
+permission does not itself authorize using protected Materials as a
+training or fine-tuning dataset, scaffold, or other training input.
+
+This repository license grants no AI-training or fine-tuning permission.
+Such permission requires a separate written agreement unless the use
+is otherwise authorized by applicable law or another applicable agreement.
+
+Nothing in this section purports to override rights separately granted
+under applicable GitHub or other hosting-platform terms.
+
+## 6. Authorship and Intellectual Property Boundaries
+
+Original Materials authored by Robbie George are attributed through
+the repository’s authorship and provenance records.
+
+Copyright claims concern protected expression in the Materials,
+including original code, writing, diagrams, and any original selection
+or arrangement of content to the extent protected by applicable law.
+
+This license does not claim exclusive copyright over:
+
+- Facts or observations.
+- General ideas or concepts.
+- Mathematical principles or relationships.
+- General methods, procedures, or systems.
+- Established scientific knowledge.
+- Independently developed third-party technologies.
+- Material that is in the public domain.
+
+References to Robbie’s Razor, the Recursion Engine, the Living Pentad,
+Naturepedia, or Grand Compression Cosmology identify the relevant
+authored project and framework materials. Those references do not
+expand copyright protection to otherwise unprotected subject matter.
+
+## 7. Independent Findings and Benchmark Reporting
+
+This license does not claim ownership of independently created
+benchmark measurements, observations, analyses, or findings.
+
+You may describe your independent evaluation results and identify the
+project being evaluated, subject to applicable law and any relevant
+separate agreement.
+
+Publishing findings does not, by itself, authorize redistribution of
+protected code, documentation, diagrams, datasets, or other Materials
+beyond the permissions otherwise available to you.
+
+Reports should distinguish:
+
+- The version of the Materials evaluated.
+- Any modifications made for the evaluation.
+- Your own methodology, findings, and interpretations.
+- Statements made by Robbie George or the original project.
+
+Do not imply that Robbie George reviewed, certified, or endorsed
+your findings unless you have written authorization to do so.
+
+## 8. Public Repository and Platform Terms
+
+This repository is publicly accessible. Public access is separate
+from permission for unrestricted reuse.
+
+Rights granted under applicable GitHub terms, including permissions
+associated with public viewing and forking, remain unaffected by
+this repository license.
+
+This license does not purport to restrict uses independently authorized
+by applicable law, applicable platform agreements, or separately
+identified licenses.
+
+It also does not represent that public repository content is technically
+protected against copying, or that adding licensing metadata creates
+an access-control mechanism.
+
+GitHub Terms of Service:
+
+https://docs.github.com/en/site-policy/github-terms/github-terms-of-service
+
+## 9. Photography, Data, Framework, and Retrieval Licensing
+
+This repository grants the limited permissions expressly stated in this
+license. Additional permissions may be available through the licensing
+programs below.
+
+The linked pages identify the appropriate licensing routes. Their inclusion
+here does not, by itself, grant additional rights or replace permissions
+already available under this license, a material-specific license,
+applicable law, an applicable platform agreement, or another valid agreement.
+
+### Photography Licensing
+
+For permission to reproduce, publish, distribute, display, or otherwise
+use Robbie George’s photographs beyond permissions already granted for
+the relevant image, see:
+
+[Nature Photography Licensing](https://www.robbiegeorgephotography.com/nature-photography-licensing)
+
+The applicable photography agreement identifies the authorized images,
+project, media, distribution, territory, duration, and other conditions.
+
+Purchasing a physical print does not, by itself, grant reproduction
+rights. A data or framework license does not automatically include
+photography rights.
+
+### Commercial Data Licensing
+
+For additional commercial permissions concerning Naturepedia content,
+structured knowledge assets, metadata, datasets, and related authored
+resources, see:
+
+[Commercial Data License](https://www.robbiegeorgephotography.com/commercial-data-license)
+
+Any licensed training, fine-tuning, embedding, persistent ingestion,
+synchronization, redistribution, or derivative-dataset use must fall
+within the scope of the applicable agreement.
+
+A commercial data license does not automatically include photography
+rights or framework implementation rights.
+
+### Framework Implementation Licensing
+
+For commercial or production use of covered framework Materials, or
+for additional implementation and deployment permissions, see:
+
+[Robbie’s Razor Framework Licensing](https://www.robbiegeorgephotography.com/robbies-razor-framework-licensing)
+
+The applicable framework agreement defines the covered materials,
+authorized implementation, deployment scope, and any associated
+services or support.
+
+A framework license does not automatically include rights to
+photographs, Naturepedia content, datasets, or other separately
+licensed assets.
+
+### Paid Machine Retrieval
+
+Payment for an x402 endpoint authorizes the identified retrieval under
+the applicable access terms.
+
+That payment does not automatically grant photography rights, broader
+commercial data reuse, AI training, redistribution, or framework
+implementation rights. Any additional permissions must be expressly
+included in the applicable license or agreement.
+
+Publicly accessible repository files do not become payment-restricted
+merely because this repository describes or links to a paid service.
+
+### Scope and Separate Agreements
+
+Rights granted for one category do not automatically extend to another.
+A written agreement may expressly authorize multiple categories.
+
+External photographs, documents, datasets, and website resources do not
+become covered by this repository’s evaluation permissions merely
+because the repository links to them.
+
+Separately identified licenses and written agreements apply to the
+materials and uses within their stated scope. Nothing in this section
+retroactively withdraws permissions validly granted under earlier terms.
+
+For licensing inquiries, identify the materials, repository version
+where applicable, intended use, and permissions requested:
+
+[Contact Robbie George](https://www.robbiegeorgephotography.com/contact)
+
+## 10. Separate Agreements and Rights Reserved
+
+A separate written agreement with the relevant rights holder may
+grant additional permissions or establish different terms for
+specified Materials and uses.
+
+Such an agreement governs only to the extent of its stated scope.
+
+All rights in the Materials that are not granted by this license,
+another applicable license or agreement, or applicable law are reserved.
+
+This license does not grant permission to imply sponsorship,
+certification, affiliation, or endorsement by Robbie George.
+
+## 11. Disclaimer
+
+To the extent permitted by applicable law, the Materials are provided
+**“AS IS”** and **“AS AVAILABLE,”** without warranties of any kind,
+express or implied, including warranties of merchantability, fitness
+for a particular purpose, or non-infringement.
+
+No warranty is made that the Materials are error-free, secure,
+complete, or suitable for a particular application.
+
+To the extent permitted by applicable law, Robbie George and other
+contributing rights holders shall not be liable for loss or damage
+arising from the use of, or inability to use, the Materials.
+
+Nothing in this section excludes or limits liability that cannot
+lawfully be excluded or limited.
+
+## 12. License Revisions and Earlier Permissions
+
+This revision does not purport to retroactively alter rights validly
+granted under an earlier license or a separate agreement.
+
+Earlier grants remain governed by their applicable terms and law.
+
+Changing this license or the repository’s visibility does not recall
+copies already obtained or establish that previously granted rights
+have automatically ended.
+
+## 13. Licensing Inquiries
+
+For permissions beyond those expressly granted here, contact
+Robbie George:
+
+https://www.robbiegeorgephotography.com/contact
+
+Please identify the Materials, repository version or release,
+intended use, deployment context, and permissions requested.

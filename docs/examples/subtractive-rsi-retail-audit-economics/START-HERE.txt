@@ -1,0 +1,24 @@
+Robbie's Razor | Retail audit economics, ten policy changes, and a Python guard
+Local development study, December 5, 2026
+Kit v0.1.1 fixes rounding in the cumulative timing verifier.
+
+1. On your Mac, double-click the ZIP. Open the resulting razor-audit-lab-v0.1.1 folder.
+2. Open results/audit-economics.png for the chart. Open README.md for the results, the costs counted, and the limits.
+3. To verify your copy, open Terminal, type cd followed by a space, drag the extracted folder from Finder into the Terminal window, then press Return. Use Python 3.10 or newer.
+4. Run these three commands one at a time.
+
+shasum -a 256 -c SHA256SUMS
+python3 -m unittest -q test_guard
+python3 verify_results.py --all-seeds
+
+The checks should report OK for the files, 14 passing tests, and a final PASS. Times from new runs will vary. Run python3 example.py to see the same return request change from “ask for receipt” to “eligible” when the receipt requirement changes. No package installation is needed for any of these steps.
+
+If you choose to publish this development result, a suitable new directory is docs/examples/subtractive-rsi-retail-audit-economics/. Copy the kit contents there in a new branch. The earlier frozen study has its own directory. Suggested PR title:
+
+Measure retail audit sampling and ten policy changes; add a reference guard
+
+Suggested PR description:
+
+Adds a six-rate audit sampling study on the published 800-reply fixture, a ten-change recovery study, a pure-Python guard, raw measurements, a chart and reproducibility checks. When one sampled error reopened the entire queue, 25% sampling yielded zero residual errors across 400 draws on the same fixture. Direct recalculation used less CPU at every tested rate. Across ten policy changes, selective revalidation used 5.3–5.5% less CPU than resetting with two-record checks. Adding exhaustive replay produced essentially equal timings. The independent Naturepedia holdout remains pending.
+
+Robbie George originated Robbie’s Razor, Subtractive RSI and Naturepedia. The attached experiment and implementation were prepared for his review.
