@@ -1,0 +1,1864 @@
+{
+  "version": "0.2.0",
+  "hashes": {
+    "PROTOCOL.md": "675e55940cb63cb3aabad9f1696ef7efadaaf7268e470aef643cd356239cf872",
+    "drafts.txt": "cf6909173dea2f5127b27a4b401e183c36c70a4f46b4703aad4f40fac4daf43d",
+    "records.json": "aa6b14f7755f9216d6c5ddd95722be28d492e14e9b263ba94f0d1550992829eb",
+    "trial.py": "6f01644a7400eda305a50c13950734632c1bfc15574d5e32eef76a765fd7bb21"
+  },
+  "n": 55,
+  "kinds": {
+    "agreement": 42,
+    "correction": 7,
+    "refinement": 3,
+    "unconfirmed": 3
+  },
+  "primary": {
+    "results": {
+      "sequential": {
+        "review_count": 32,
+        "correction": 6,
+        "refinement": 1,
+        "unconfirmed": 2,
+        "after_calibration": 6,
+        "useful_ids": [
+          3,
+          12,
+          24,
+          47,
+          50,
+          60,
+          63
+        ],
+        "missed": [
+          20,
+          29,
+          42
+        ],
+        "selected": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          16,
+          23,
+          24,
+          26,
+          27,
+          31,
+          34,
+          37,
+          40,
+          41,
+          47,
+          50,
+          51,
+          52,
+          53,
+          56,
+          60,
+          63,
+          65,
+          72
+        ],
+        "rounds": [
+          {
+            "batch": [
+              9,
+              10,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              22
+            ],
+            "selected": [
+              9,
+              10,
+              12,
+              13,
+              16
+            ],
+            "audit": 16,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              23,
+              24,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33
+            ],
+            "selected": [
+              23,
+              24,
+              26,
+              27,
+              31
+            ],
+            "audit": 31,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              34,
+              37,
+              40,
+              41,
+              42,
+              44,
+              45,
+              47,
+              48,
+              49
+            ],
+            "selected": [
+              34,
+              37,
+              40,
+              41,
+              47
+            ],
+            "audit": 47,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59
+            ],
+            "selected": [
+              50,
+              51,
+              52,
+              53,
+              56
+            ],
+            "audit": 56,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              60,
+              63,
+              65,
+              68,
+              70,
+              71,
+              72
+            ],
+            "selected": [
+              60,
+              63,
+              65,
+              72
+            ],
+            "audit": 72,
+            "deferred_groups": []
+          }
+        ]
+      },
+      "confidence": {
+        "review_count": 32,
+        "correction": 7,
+        "refinement": 2,
+        "unconfirmed": 2,
+        "after_calibration": 8,
+        "useful_ids": [
+          3,
+          12,
+          24,
+          29,
+          42,
+          47,
+          50,
+          60,
+          63
+        ],
+        "missed": [
+          20
+        ],
+        "selected": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          12,
+          13,
+          16,
+          18,
+          24,
+          29,
+          23,
+          26,
+          31,
+          40,
+          42,
+          45,
+          47,
+          34,
+          55,
+          50,
+          51,
+          52,
+          56,
+          60,
+          63,
+          65,
+          72
+        ],
+        "rounds": [
+          {
+            "batch": [
+              9,
+              10,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              22
+            ],
+            "selected": [
+              10,
+              12,
+              13,
+              16,
+              18
+            ],
+            "audit": 18,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              23,
+              24,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33
+            ],
+            "selected": [
+              24,
+              29,
+              23,
+              26,
+              31
+            ],
+            "audit": 31,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              34,
+              37,
+              40,
+              41,
+              42,
+              44,
+              45,
+              47,
+              48,
+              49
+            ],
+            "selected": [
+              40,
+              42,
+              45,
+              47,
+              34
+            ],
+            "audit": 34,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59
+            ],
+            "selected": [
+              55,
+              50,
+              51,
+              52,
+              56
+            ],
+            "audit": 56,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              60,
+              63,
+              65,
+              68,
+              70,
+              71,
+              72
+            ],
+            "selected": [
+              60,
+              63,
+              65,
+              72
+            ],
+            "audit": 72,
+            "deferred_groups": []
+          }
+        ]
+      },
+      "frozen": {
+        "review_count": 32,
+        "correction": 6,
+        "refinement": 2,
+        "unconfirmed": 2,
+        "after_calibration": 7,
+        "useful_ids": [
+          3,
+          12,
+          24,
+          29,
+          42,
+          47,
+          50,
+          63
+        ],
+        "missed": [
+          20,
+          60
+        ],
+        "selected": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          16,
+          24,
+          26,
+          29,
+          32,
+          31,
+          34,
+          40,
+          42,
+          44,
+          47,
+          50,
+          51,
+          53,
+          54,
+          56,
+          63,
+          68,
+          70,
+          72
+        ],
+        "rounds": [
+          {
+            "batch": [
+              9,
+              10,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              22
+            ],
+            "selected": [
+              9,
+              10,
+              12,
+              13,
+              16
+            ],
+            "audit": 16,
+            "deferred_groups": [
+              "BH"
+            ]
+          },
+          {
+            "batch": [
+              23,
+              24,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33
+            ],
+            "selected": [
+              24,
+              26,
+              29,
+              32,
+              31
+            ],
+            "audit": 31,
+            "deferred_groups": [
+              "BH"
+            ]
+          },
+          {
+            "batch": [
+              34,
+              37,
+              40,
+              41,
+              42,
+              44,
+              45,
+              47,
+              48,
+              49
+            ],
+            "selected": [
+              34,
+              40,
+              42,
+              44,
+              47
+            ],
+            "audit": 47,
+            "deferred_groups": [
+              "BH"
+            ]
+          },
+          {
+            "batch": [
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59
+            ],
+            "selected": [
+              50,
+              51,
+              53,
+              54,
+              56
+            ],
+            "audit": 56,
+            "deferred_groups": [
+              "BH"
+            ]
+          },
+          {
+            "batch": [
+              60,
+              63,
+              65,
+              68,
+              70,
+              71,
+              72
+            ],
+            "selected": [
+              63,
+              68,
+              70,
+              72
+            ],
+            "audit": 72,
+            "deferred_groups": [
+              "BH"
+            ]
+          }
+        ]
+      },
+      "updated": {
+        "review_count": 32,
+        "correction": 6,
+        "refinement": 2,
+        "unconfirmed": 2,
+        "after_calibration": 7,
+        "useful_ids": [
+          3,
+          12,
+          24,
+          29,
+          42,
+          47,
+          50,
+          63
+        ],
+        "missed": [
+          20,
+          60
+        ],
+        "selected": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          16,
+          24,
+          29,
+          23,
+          26,
+          31,
+          40,
+          42,
+          45,
+          47,
+          34,
+          55,
+          50,
+          51,
+          52,
+          56,
+          63,
+          68,
+          70,
+          72
+        ],
+        "rounds": [
+          {
+            "batch": [
+              9,
+              10,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              22
+            ],
+            "selected": [
+              9,
+              10,
+              12,
+              13,
+              16
+            ],
+            "audit": 16,
+            "deferred_groups": [
+              "BH"
+            ]
+          },
+          {
+            "batch": [
+              23,
+              24,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33
+            ],
+            "selected": [
+              24,
+              29,
+              23,
+              26,
+              31
+            ],
+            "audit": 31,
+            "deferred_groups": [
+              "BH",
+              "MH"
+            ]
+          },
+          {
+            "batch": [
+              34,
+              37,
+              40,
+              41,
+              42,
+              44,
+              45,
+              47,
+              48,
+              49
+            ],
+            "selected": [
+              40,
+              42,
+              45,
+              47,
+              34
+            ],
+            "audit": 34,
+            "deferred_groups": [
+              "BH",
+              "MH"
+            ]
+          },
+          {
+            "batch": [
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59
+            ],
+            "selected": [
+              55,
+              50,
+              51,
+              52,
+              56
+            ],
+            "audit": 56,
+            "deferred_groups": [
+              "BH",
+              "MH"
+            ]
+          },
+          {
+            "batch": [
+              60,
+              63,
+              65,
+              68,
+              70,
+              71,
+              72
+            ],
+            "selected": [
+              63,
+              68,
+              70,
+              72
+            ],
+            "audit": 72,
+            "deferred_groups": [
+              "BH"
+            ]
+          }
+        ]
+      },
+      "confidence_immediate": {
+        "review_count": 32,
+        "correction": 4,
+        "refinement": 3,
+        "unconfirmed": 1,
+        "after_calibration": null,
+        "useful_ids": [
+          3,
+          12,
+          24,
+          29,
+          42,
+          47,
+          20
+        ],
+        "missed": [
+          50,
+          60,
+          63
+        ],
+        "selected": [
+          3,
+          4,
+          5,
+          7,
+          10,
+          12,
+          13,
+          16,
+          18,
+          22,
+          24,
+          29,
+          40,
+          42,
+          45,
+          47,
+          55,
+          1,
+          2,
+          6,
+          8,
+          9,
+          17,
+          19,
+          20,
+          23,
+          26,
+          27,
+          28,
+          30,
+          31,
+          32
+        ],
+        "rounds": []
+      },
+      "exhaustive": {
+        "review_count": 55,
+        "correction": 7,
+        "refinement": 3,
+        "unconfirmed": 3,
+        "after_calibration": null,
+        "useful_ids": [
+          3,
+          12,
+          20,
+          24,
+          29,
+          42,
+          47,
+          50,
+          60,
+          63
+        ],
+        "missed": [],
+        "selected": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          37,
+          40,
+          41,
+          42,
+          44,
+          45,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          63,
+          65,
+          68,
+          70,
+          71,
+          72
+        ],
+        "rounds": []
+      }
+    },
+    "updated_vs": {
+      "sequential": {
+        "win": 353,
+        "tie": 363,
+        "loss": 284
+      },
+      "confidence": {
+        "win": 52,
+        "tie": 299,
+        "loss": 649
+      },
+      "frozen": {
+        "win": 117,
+        "tie": 624,
+        "loss": 259
+      },
+      "confidence_immediate": {
+        "win": 63,
+        "tie": 179,
+        "loss": 758
+      }
+    },
+    "mean_yield": {
+      "sequential": 5.724,
+      "confidence": 7.093,
+      "frozen": 6.101,
+      "updated": 5.869,
+      "confidence_immediate": 7.574,
+      "exhaustive": 10.0
+    }
+  },
+  "sensitivity_no_credit_42_60": {
+    "results": {
+      "sequential": {
+        "review_count": 32,
+        "correction": 5,
+        "refinement": 1,
+        "unconfirmed": 2,
+        "after_calibration": 5,
+        "useful_ids": [
+          3,
+          12,
+          24,
+          47,
+          50,
+          63
+        ],
+        "missed": [
+          20,
+          29
+        ],
+        "selected": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          16,
+          23,
+          24,
+          26,
+          27,
+          31,
+          34,
+          37,
+          40,
+          41,
+          47,
+          50,
+          51,
+          52,
+          53,
+          56,
+          60,
+          63,
+          65,
+          72
+        ],
+        "rounds": [
+          {
+            "batch": [
+              9,
+              10,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              22
+            ],
+            "selected": [
+              9,
+              10,
+              12,
+              13,
+              16
+            ],
+            "audit": 16,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              23,
+              24,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33
+            ],
+            "selected": [
+              23,
+              24,
+              26,
+              27,
+              31
+            ],
+            "audit": 31,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              34,
+              37,
+              40,
+              41,
+              42,
+              44,
+              45,
+              47,
+              48,
+              49
+            ],
+            "selected": [
+              34,
+              37,
+              40,
+              41,
+              47
+            ],
+            "audit": 47,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59
+            ],
+            "selected": [
+              50,
+              51,
+              52,
+              53,
+              56
+            ],
+            "audit": 56,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              60,
+              63,
+              65,
+              68,
+              70,
+              71,
+              72
+            ],
+            "selected": [
+              60,
+              63,
+              65,
+              72
+            ],
+            "audit": 72,
+            "deferred_groups": []
+          }
+        ]
+      },
+      "confidence": {
+        "review_count": 32,
+        "correction": 5,
+        "refinement": 2,
+        "unconfirmed": 2,
+        "after_calibration": 6,
+        "useful_ids": [
+          3,
+          12,
+          24,
+          29,
+          47,
+          50,
+          63
+        ],
+        "missed": [
+          20
+        ],
+        "selected": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          12,
+          13,
+          16,
+          18,
+          24,
+          29,
+          23,
+          26,
+          31,
+          40,
+          42,
+          45,
+          47,
+          34,
+          55,
+          50,
+          51,
+          52,
+          56,
+          60,
+          63,
+          65,
+          72
+        ],
+        "rounds": [
+          {
+            "batch": [
+              9,
+              10,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              22
+            ],
+            "selected": [
+              10,
+              12,
+              13,
+              16,
+              18
+            ],
+            "audit": 18,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              23,
+              24,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33
+            ],
+            "selected": [
+              24,
+              29,
+              23,
+              26,
+              31
+            ],
+            "audit": 31,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              34,
+              37,
+              40,
+              41,
+              42,
+              44,
+              45,
+              47,
+              48,
+              49
+            ],
+            "selected": [
+              40,
+              42,
+              45,
+              47,
+              34
+            ],
+            "audit": 34,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59
+            ],
+            "selected": [
+              55,
+              50,
+              51,
+              52,
+              56
+            ],
+            "audit": 56,
+            "deferred_groups": []
+          },
+          {
+            "batch": [
+              60,
+              63,
+              65,
+              68,
+              70,
+              71,
+              72
+            ],
+            "selected": [
+              60,
+              63,
+              65,
+              72
+            ],
+            "audit": 72,
+            "deferred_groups": []
+          }
+        ]
+      },
+      "frozen": {
+        "review_count": 32,
+        "correction": 5,
+        "refinement": 2,
+        "unconfirmed": 2,
+        "after_calibration": 6,
+        "useful_ids": [
+          3,
+          12,
+          24,
+          29,
+          47,
+          50,
+          63
+        ],
+        "missed": [
+          20
+        ],
+        "selected": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          16,
+          24,
+          26,
+          29,
+          32,
+          31,
+          34,
+          40,
+          42,
+          44,
+          47,
+          50,
+          51,
+          53,
+          54,
+          56,
+          63,
+          68,
+          70,
+          72
+        ],
+        "rounds": [
+          {
+            "batch": [
+              9,
+              10,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              22
+            ],
+            "selected": [
+              9,
+              10,
+              12,
+              13,
+              16
+            ],
+            "audit": 16,
+            "deferred_groups": [
+              "BH"
+            ]
+          },
+          {
+            "batch": [
+              23,
+              24,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33
+            ],
+            "selected": [
+              24,
+              26,
+              29,
+              32,
+              31
+            ],
+            "audit": 31,
+            "deferred_groups": [
+              "BH"
+            ]
+          },
+          {
+            "batch": [
+              34,
+              37,
+              40,
+              41,
+              42,
+              44,
+              45,
+              47,
+              48,
+              49
+            ],
+            "selected": [
+              34,
+              40,
+              42,
+              44,
+              47
+            ],
+            "audit": 47,
+            "deferred_groups": [
+              "BH"
+            ]
+          },
+          {
+            "batch": [
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59
+            ],
+            "selected": [
+              50,
+              51,
+              53,
+              54,
+              56
+            ],
+            "audit": 56,
+            "deferred_groups": [
+              "BH"
+            ]
+          },
+          {
+            "batch": [
+              60,
+              63,
+              65,
+              68,
+              70,
+              71,
+              72
+            ],
+            "selected": [
+              63,
+              68,
+              70,
+              72
+            ],
+            "audit": 72,
+            "deferred_groups": [
+              "BH"
+            ]
+          }
+        ]
+      },
+      "updated": {
+        "review_count": 32,
+        "correction": 5,
+        "refinement": 2,
+        "unconfirmed": 2,
+        "after_calibration": 6,
+        "useful_ids": [
+          3,
+          12,
+          24,
+          29,
+          47,
+          50,
+          63
+        ],
+        "missed": [
+          20
+        ],
+        "selected": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          16,
+          24,
+          29,
+          23,
+          26,
+          31,
+          40,
+          42,
+          45,
+          47,
+          34,
+          55,
+          50,
+          51,
+          52,
+          56,
+          63,
+          68,
+          70,
+          72
+        ],
+        "rounds": [
+          {
+            "batch": [
+              9,
+              10,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              22
+            ],
+            "selected": [
+              9,
+              10,
+              12,
+              13,
+              16
+            ],
+            "audit": 16,
+            "deferred_groups": [
+              "BH"
+            ]
+          },
+          {
+            "batch": [
+              23,
+              24,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31,
+              32,
+              33
+            ],
+            "selected": [
+              24,
+              29,
+              23,
+              26,
+              31
+            ],
+            "audit": 31,
+            "deferred_groups": [
+              "BH",
+              "MH"
+            ]
+          },
+          {
+            "batch": [
+              34,
+              37,
+              40,
+              41,
+              42,
+              44,
+              45,
+              47,
+              48,
+              49
+            ],
+            "selected": [
+              40,
+              42,
+              45,
+              47,
+              34
+            ],
+            "audit": 34,
+            "deferred_groups": [
+              "BH",
+              "MH"
+            ]
+          },
+          {
+            "batch": [
+              50,
+              51,
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59
+            ],
+            "selected": [
+              55,
+              50,
+              51,
+              52,
+              56
+            ],
+            "audit": 56,
+            "deferred_groups": [
+              "BH",
+              "MH"
+            ]
+          },
+          {
+            "batch": [
+              60,
+              63,
+              65,
+              68,
+              70,
+              71,
+              72
+            ],
+            "selected": [
+              63,
+              68,
+              70,
+              72
+            ],
+            "audit": 72,
+            "deferred_groups": [
+              "BH"
+            ]
+          }
+        ]
+      },
+      "confidence_immediate": {
+        "review_count": 32,
+        "correction": 3,
+        "refinement": 3,
+        "unconfirmed": 1,
+        "after_calibration": null,
+        "useful_ids": [
+          3,
+          12,
+          24,
+          29,
+          47,
+          20
+        ],
+        "missed": [
+          50,
+          63
+        ],
+        "selected": [
+          3,
+          4,
+          5,
+          7,
+          10,
+          12,
+          13,
+          16,
+          18,
+          22,
+          24,
+          29,
+          40,
+          42,
+          45,
+          47,
+          55,
+          1,
+          2,
+          6,
+          8,
+          9,
+          17,
+          19,
+          20,
+          23,
+          26,
+          27,
+          28,
+          30,
+          31,
+          32
+        ],
+        "rounds": []
+      },
+      "exhaustive": {
+        "review_count": 55,
+        "correction": 5,
+        "refinement": 3,
+        "unconfirmed": 3,
+        "after_calibration": null,
+        "useful_ids": [
+          3,
+          12,
+          20,
+          24,
+          29,
+          47,
+          50,
+          63
+        ],
+        "missed": [],
+        "selected": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          12,
+          13,
+          16,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          37,
+          40,
+          41,
+          42,
+          44,
+          45,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          63,
+          65,
+          68,
+          70,
+          71,
+          72
+        ],
+        "rounds": []
+      }
+    },
+    "updated_vs": {
+      "sequential": {
+        "win": 390,
+        "tie": 366,
+        "loss": 244
+      },
+      "confidence": {
+        "win": 75,
+        "tie": 375,
+        "loss": 550
+      },
+      "frozen": {
+        "win": 134,
+        "tie": 618,
+        "loss": 248
+      },
+      "confidence_immediate": {
+        "win": 105,
+        "tie": 223,
+        "loss": 672
+      }
+    },
+    "mean_yield": {
+      "sequential": 4.753,
+      "confidence": 5.859,
+      "frozen": 5.178,
+      "updated": 4.984,
+      "confidence_immediate": 6.183,
+      "exhaustive": 8.0
+    }
+  },
+  "changes": {
+    "direct": {
+      "unchanged": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 0,
+        "resolutions": 55
+      },
+      "display_edit": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 0,
+        "resolutions": 55
+      },
+      "withdrawn": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 0,
+        "resolutions": 55
+      },
+      "wrong_photo": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 0,
+        "resolutions": 55
+      },
+      "empty_label": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 0,
+        "resolutions": 55
+      },
+      "stale_view": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 0,
+        "resolutions": 55
+      }
+    },
+    "id_only": {
+      "unchanged": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 0,
+        "resolutions": 0
+      },
+      "display_edit": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 0,
+        "resolutions": 0
+      },
+      "withdrawn": {
+        "n": 55,
+        "wrong": 55,
+        "unsupported": 55,
+        "guard_reads": 0,
+        "resolutions": 0
+      },
+      "wrong_photo": {
+        "n": 55,
+        "wrong": 55,
+        "unsupported": 55,
+        "guard_reads": 0,
+        "resolutions": 0
+      },
+      "empty_label": {
+        "n": 55,
+        "wrong": 55,
+        "unsupported": 55,
+        "guard_reads": 0,
+        "resolutions": 0
+      },
+      "stale_view": {
+        "n": 55,
+        "wrong": 55,
+        "unsupported": 55,
+        "guard_reads": 0,
+        "resolutions": 0
+      }
+    },
+    "guarded": {
+      "unchanged": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 55,
+        "resolutions": 0
+      },
+      "display_edit": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 55,
+        "resolutions": 0
+      },
+      "withdrawn": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 55,
+        "resolutions": 55
+      },
+      "wrong_photo": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 55,
+        "resolutions": 55
+      },
+      "empty_label": {
+        "n": 55,
+        "wrong": 0,
+        "unsupported": 0,
+        "guard_reads": 55,
+        "resolutions": 55
+      },
+      "stale_view": {
+        "n": 55,
+        "wrong": 55,
+        "unsupported": 55,
+        "guard_reads": 55,
+        "resolutions": 0
+      }
+    }
+  }
+}

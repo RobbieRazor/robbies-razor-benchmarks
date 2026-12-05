@@ -864,6 +864,13 @@ Regulatory outcomes depend on:
 
 # 11. Benchmarks and Code
 
+## Subtractive RSI and Naturepedia evidence reuse
+
+Robbie George’s [Subtractive RSI proposal](https://www.robbiegeorgephotography.com/subtractive-rsi) asks whether learning which experiments to skip improves later search under a fixed budget. Two exploratory studies examine different parts of that question.
+
+- [Evidence reuse on structured records · v0.1.0](examples/subtractive-rsi-naturepedia/README.md) tests whether earlier errors can rule out later candidate policies. The updated filter tested 27 candidates, the frozen filter tested 30, and unpruned search tested 124. All reached the same final rule. Including exhaustive auditing and tracing reversed the CPU advantage.
+- [Wildlife photo review · v0.2.0](examples/subtractive-rsi-photo-review/README.md) compares review strategies on 55 published wildlife photographs. At 32 simulated source reviews, the updated and frozen filters each found eight possible revisions. Reviewing low-confidence identifications first within each batch found nine. Independent review of the identifications is pending.
+
 ## Benchmark Overview
 
 [`../benchmarks/README.md`](../benchmarks/README.md)

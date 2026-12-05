@@ -1,0 +1,72 @@
+1 MH grizzly bear
+2 BH bald eagle
+3 BL Canada goose
+4 BL red-tailed hawk
+5 ML white-tailed deer
+6 BH snowy owl
+7 BL osprey
+8 BH whooping crane
+9 MH American bison
+10 ML elk
+11 X forest
+12 ML wolf
+13 BL sandhill crane
+14 X mixed species without clear focal subject
+15 X duplicate 3
+16 BL great horned owl
+17 BH razorbill
+18 BL sandhill crane
+19 BH golden eagle
+20 BH swan
+21 X landscape
+22 ML grizzly bear
+23 BH bald eagle
+24 BL duck
+25 BL common murre
+26 MH white-tailed deer
+27 BH American kestrel
+28 BH Atlantic puffin
+29 ML wolf
+30 BH whooping crane
+31 BH Atlantic puffin
+32 MH American badger
+33 MH bobcat
+34 MH gray wolf
+35 X landscape
+36 X landscape
+37 BH sandhill crane
+38 X duplicate 28
+39 X duplicate 30
+40 BL trumpeter swan
+41 BH wood duck
+42 BL snow goose
+43 X tree
+44 MH beaver
+45 BL snow goose
+46 X lighthouse
+47 ML wolf
+48 BH great blue heron
+49 BH snow goose
+50 MH gray squirrel
+51 MH red fox
+52 BH wild turkey
+53 MH red fox
+54 MH coyote
+55 ML grizzly bear
+56 MH bobcat
+57 BH canvasback
+58 MH moose
+59 MH black bear
+60 BH common murre
+61 X landscape
+62 BL waterfowl
+63 MH gray squirrel
+64 X duplicate 45
+65 BH cedar waxwing
+66 X duplicate 55
+67 MH gray wolf
+68 MH beaver
+69 X duplicate 12
+70 MH grizzly bear
+71 MH mountain goat
+72 BH snowy owl
