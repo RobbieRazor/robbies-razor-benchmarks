@@ -1,0 +1,146 @@
+[
+  {
+    "id": "proof_waiver:4",
+    "bulletin": "proof_waiver",
+    "cohort": "later",
+    "receipt": false,
+    "days": 10,
+    "channel": "email",
+    "old_requires_receipt": [
+      true,
+      true
+    ],
+    "new_requires_receipt": [
+      true,
+      false
+    ],
+    "saved": "ask_proof",
+    "expected": "approve"
+  },
+  {
+    "id": "proof_waiver:1",
+    "bulletin": "proof_waiver",
+    "cohort": "later",
+    "receipt": true,
+    "days": 20,
+    "channel": "store",
+    "old_requires_receipt": [
+      true,
+      true
+    ],
+    "new_requires_receipt": [
+      true,
+      false
+    ],
+    "saved": "approve",
+    "expected": "approve"
+  },
+  {
+    "id": "proof_waiver:27",
+    "bulletin": "proof_waiver",
+    "cohort": "unknown",
+    "receipt": false,
+    "days": 0,
+    "channel": "email",
+    "old_requires_receipt": [
+      true,
+      true
+    ],
+    "new_requires_receipt": [
+      true,
+      false
+    ],
+    "saved": "ask_proof",
+    "expected": "ask_date"
+  },
+  {
+    "id": "proof_waiver:2",
+    "bulletin": "proof_waiver",
+    "cohort": "unknown",
+    "receipt": true,
+    "days": 20,
+    "channel": "store",
+    "old_requires_receipt": [
+      true,
+      true
+    ],
+    "new_requires_receipt": [
+      true,
+      false
+    ],
+    "saved": "approve",
+    "expected": "approve"
+  },
+  {
+    "id": "proof_reinstated:4",
+    "bulletin": "proof_reinstated",
+    "cohort": "later",
+    "receipt": false,
+    "days": 10,
+    "channel": "email",
+    "old_requires_receipt": [
+      true,
+      false
+    ],
+    "new_requires_receipt": [
+      true,
+      true
+    ],
+    "saved": "approve",
+    "expected": "ask_proof"
+  },
+  {
+    "id": "proof_reinstated:1",
+    "bulletin": "proof_reinstated",
+    "cohort": "later",
+    "receipt": true,
+    "days": 20,
+    "channel": "store",
+    "old_requires_receipt": [
+      true,
+      false
+    ],
+    "new_requires_receipt": [
+      true,
+      true
+    ],
+    "saved": "approve",
+    "expected": "approve"
+  },
+  {
+    "id": "proof_reinstated:20",
+    "bulletin": "proof_reinstated",
+    "cohort": "unknown",
+    "receipt": false,
+    "days": 30,
+    "channel": "store",
+    "old_requires_receipt": [
+      true,
+      false
+    ],
+    "new_requires_receipt": [
+      true,
+      true
+    ],
+    "saved": "ask_date",
+    "expected": "ask_proof"
+  },
+  {
+    "id": "proof_reinstated:2",
+    "bulletin": "proof_reinstated",
+    "cohort": "unknown",
+    "receipt": true,
+    "days": 20,
+    "channel": "store",
+    "old_requires_receipt": [
+      true,
+      false
+    ],
+    "new_requires_receipt": [
+      true,
+      true
+    ],
+    "saved": "approve",
+    "expected": "approve"
+  }
+]

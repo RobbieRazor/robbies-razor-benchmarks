@@ -1,0 +1,10 @@
+Retail model-cost pilot | recorded December 5, 2026
+
+To verify the published live evidence on a Mac, extract the ZIP in Downloads and run:
+
+cd "$HOME/Downloads/subtractive-rsi-retail-model-cost" && python3 -B verify.py
+
+Expected cost difference: $0.00004140 (36.67%). Both arms answered 8/8 correctly.
+To compare with your original private ledger, add --original followed by its path.
+To run the separate offline simulation in the original protocol, run python3 -B pilot.py check.
+Both verification commands are local and incur no API charge.
