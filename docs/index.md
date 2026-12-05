@@ -885,6 +885,8 @@ When verification required recalculating every skipped reply, direct review used
 
 [Can three reused return decisions pay for a spot check?](examples/subtractive-rsi-retail-model-cost/README.md) compares direct and guarded model review on eight synthetic retail returns. Both methods answered all eight correctly. Guarded review rechecked four returns affected by the policy change, spot-checked one saved reply, and reused three. That took five model generations versus eight for direct review. Estimated generation cost fell from $0.00011290 to $0.00007150, a 36.67% reduction on this run. The estimate excludes local processing and eight preliminary token-count requests.
 
+[Can a checked caption go stale before publication?](examples/subtractive-rsi-publication-revision/README.md) tests what happens when an observer corrects the only note supporting a caption after review but before publication. An ordinary write published the stale decision. Requiring the source revision to match at the moment of writing blocked it, and a fresh read marked the claim as unresolved. When the short note stayed unchanged, direct rereading was faster than checking its authenticated revision.
+
 ## Benchmark Overview
 
 [`../benchmarks/README.md`](../benchmarks/README.md)
