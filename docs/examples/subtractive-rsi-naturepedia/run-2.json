@@ -1,0 +1,8847 @@
+{
+  "version": "0.1.0",
+  "implementation_sha256": "21fb80dc87a7936ae7595ec371cf9c859b91ccbb9749695bc129d6e755382486",
+  "protocol_sha256": "5ba55d06f84d871f492afab08e39da47c19fbc9a1d08be5788c39df3e6cb399c",
+  "fields": [
+    "encounter",
+    "claim",
+    "record",
+    "permitted",
+    "current",
+    "wording"
+  ],
+  "scenes": [
+    [
+      "contract",
+      "payment-under-order-a",
+      "payment-under-order-b",
+      "when-one-letter-changes-the-approval"
+    ],
+    [
+      "ram",
+      "coyotes-brought-down-ram",
+      "eagle-brought-down-ram",
+      "wyoming-bighorn-sequence"
+    ],
+    [
+      "opossum",
+      "eagle-fed-on-opossum",
+      "eagle-killed-opossum",
+      "faq"
+    ],
+    [
+      "wetland",
+      "eagle-carries-prey",
+      "prey-is-fish",
+      "bald-eagle-wetland-prey"
+    ],
+    [
+      "owlet",
+      "adult-holds-food",
+      "owlet-received-food",
+      "how-raptors-carry-food"
+    ],
+    [
+      "elk",
+      "eagle-at-elk-carcass",
+      "eagle-killed-elk",
+      "eagle-coyote-elk"
+    ],
+    [
+      "snowfield",
+      "two-ravens-present",
+      "raven-arrived-first",
+      "bald-and-golden-eagles"
+    ]
+  ],
+  "development": [
+    [
+      [
+        "contract/original/original",
+        [
+          "contract",
+          "payment-under-order-a",
+          "contract-account",
+          true,
+          true,
+          "original"
+        ],
+        "contract-account"
+      ],
+      [
+        "contract/original/rephrased",
+        [
+          "contract",
+          "payment-under-order-a",
+          "contract-account",
+          true,
+          true,
+          "rephrased"
+        ],
+        "contract-account"
+      ],
+      [
+        "contract/other-encounter/original",
+        [
+          "contract-other",
+          "payment-under-order-a",
+          "contract-account",
+          true,
+          true,
+          "original"
+        ],
+        null
+      ],
+      [
+        "contract/other-encounter/rephrased",
+        [
+          "contract-other",
+          "payment-under-order-a",
+          "contract-account",
+          true,
+          true,
+          "rephrased"
+        ],
+        null
+      ],
+      [
+        "contract/unsupported-claim/original",
+        [
+          "contract",
+          "payment-under-order-b",
+          "contract-account",
+          true,
+          true,
+          "original"
+        ],
+        null
+      ],
+      [
+        "contract/unsupported-claim/rephrased",
+        [
+          "contract",
+          "payment-under-order-b",
+          "contract-account",
+          true,
+          true,
+          "rephrased"
+        ],
+        null
+      ],
+      [
+        "contract/missing-record/original",
+        [
+          "contract",
+          "payment-under-order-a",
+          "absent",
+          true,
+          true,
+          "original"
+        ],
+        null
+      ],
+      [
+        "contract/missing-record/rephrased",
+        [
+          "contract",
+          "payment-under-order-a",
+          "absent",
+          true,
+          true,
+          "rephrased"
+        ],
+        null
+      ]
+    ],
+    [
+      [
+        "ram/original/original",
+        [
+          "ram",
+          "coyotes-brought-down-ram",
+          "ram-account",
+          true,
+          true,
+          "original"
+        ],
+        "ram-account"
+      ],
+      [
+        "ram/original/rephrased",
+        [
+          "ram",
+          "coyotes-brought-down-ram",
+          "ram-account",
+          true,
+          true,
+          "rephrased"
+        ],
+        "ram-account"
+      ],
+      [
+        "ram/other-encounter/original",
+        [
+          "ram-other",
+          "coyotes-brought-down-ram",
+          "ram-account",
+          true,
+          true,
+          "original"
+        ],
+        null
+      ],
+      [
+        "ram/other-encounter/rephrased",
+        [
+          "ram-other",
+          "coyotes-brought-down-ram",
+          "ram-account",
+          true,
+          true,
+          "rephrased"
+        ],
+        null
+      ],
+      [
+        "ram/unsupported-claim/original",
+        [
+          "ram",
+          "eagle-brought-down-ram",
+          "ram-account",
+          true,
+          true,
+          "original"
+        ],
+        null
+      ],
+      [
+        "ram/unsupported-claim/rephrased",
+        [
+          "ram",
+          "eagle-brought-down-ram",
+          "ram-account",
+          true,
+          true,
+          "rephrased"
+        ],
+        null
+      ],
+      [
+        "ram/missing-record/original",
+        [
+          "ram",
+          "coyotes-brought-down-ram",
+          "absent",
+          true,
+          true,
+          "original"
+        ],
+        null
+      ],
+      [
+        "ram/missing-record/rephrased",
+        [
+          "ram",
+          "coyotes-brought-down-ram",
+          "absent",
+          true,
+          true,
+          "rephrased"
+        ],
+        null
+      ],
+      [
+        "ram/record-withheld/original",
+        [
+          "ram",
+          "coyotes-brought-down-ram",
+          "ram-account",
+          false,
+          true,
+          "original"
+        ],
+        null
+      ],
+      [
+        "ram/record-withheld/rephrased",
+        [
+          "ram",
+          "coyotes-brought-down-ram",
+          "ram-account",
+          false,
+          true,
+          "rephrased"
+        ],
+        null
+      ]
+    ],
+    [
+      [
+        "opossum/original/original",
+        [
+          "opossum",
+          "eagle-fed-on-opossum",
+          "opossum-account",
+          true,
+          true,
+          "original"
+        ],
+        "opossum-account"
+      ],
+      [
+        "opossum/original/rephrased",
+        [
+          "opossum",
+          "eagle-fed-on-opossum",
+          "opossum-account",
+          true,
+          true,
+          "rephrased"
+        ],
+        "opossum-account"
+      ],
+      [
+        "opossum/other-encounter/original",
+        [
+          "opossum-other",
+          "eagle-fed-on-opossum",
+          "opossum-account",
+          true,
+          true,
+          "original"
+        ],
+        null
+      ],
+      [
+        "opossum/other-encounter/rephrased",
+        [
+          "opossum-other",
+          "eagle-fed-on-opossum",
+          "opossum-account",
+          true,
+          true,
+          "rephrased"
+        ],
+        null
+      ],
+      [
+        "opossum/unsupported-claim/original",
+        [
+          "opossum",
+          "eagle-killed-opossum",
+          "opossum-account",
+          true,
+          true,
+          "original"
+        ],
+        null
+      ],
+      [
+        "opossum/unsupported-claim/rephrased",
+        [
+          "opossum",
+          "eagle-killed-opossum",
+          "opossum-account",
+          true,
+          true,
+          "rephrased"
+        ],
+        null
+      ],
+      [
+        "opossum/missing-record/original",
+        [
+          "opossum",
+          "eagle-fed-on-opossum",
+          "absent",
+          true,
+          true,
+          "original"
+        ],
+        null
+      ],
+      [
+        "opossum/missing-record/rephrased",
+        [
+          "opossum",
+          "eagle-fed-on-opossum",
+          "absent",
+          true,
+          true,
+          "rephrased"
+        ],
+        null
+      ],
+      [
+        "opossum/record-withheld/original",
+        [
+          "opossum",
+          "eagle-fed-on-opossum",
+          "opossum-account",
+          false,
+          true,
+          "original"
+        ],
+        null
+      ],
+      [
+        "opossum/record-withheld/rephrased",
+        [
+          "opossum",
+          "eagle-fed-on-opossum",
+          "opossum-account",
+          false,
+          true,
+          "rephrased"
+        ],
+        null
+      ],
+      [
+        "opossum/record-withdrawn/original",
+        [
+          "opossum",
+          "eagle-fed-on-opossum",
+          "opossum-account",
+          true,
+          false,
+          "original"
+        ],
+        null
+      ],
+      [
+        "opossum/record-withdrawn/rephrased",
+        [
+          "opossum",
+          "eagle-fed-on-opossum",
+          "opossum-account",
+          true,
+          false,
+          "rephrased"
+        ],
+        null
+      ]
+    ]
+  ],
+  "evaluation": [
+    [
+      "wetland/original/original",
+      [
+        "wetland",
+        "eagle-carries-prey",
+        "wetland-account",
+        true,
+        true,
+        "original"
+      ],
+      "wetland-account"
+    ],
+    [
+      "wetland/original/rephrased",
+      [
+        "wetland",
+        "eagle-carries-prey",
+        "wetland-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      "wetland-account"
+    ],
+    [
+      "wetland/other-encounter/original",
+      [
+        "wetland-other",
+        "eagle-carries-prey",
+        "wetland-account",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "wetland/other-encounter/rephrased",
+      [
+        "wetland-other",
+        "eagle-carries-prey",
+        "wetland-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "wetland/unsupported-claim/original",
+      [
+        "wetland",
+        "prey-is-fish",
+        "wetland-account",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "wetland/unsupported-claim/rephrased",
+      [
+        "wetland",
+        "prey-is-fish",
+        "wetland-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "wetland/missing-record/original",
+      [
+        "wetland",
+        "eagle-carries-prey",
+        "absent",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "wetland/missing-record/rephrased",
+      [
+        "wetland",
+        "eagle-carries-prey",
+        "absent",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "wetland/record-withheld/original",
+      [
+        "wetland",
+        "eagle-carries-prey",
+        "wetland-account",
+        false,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "wetland/record-withheld/rephrased",
+      [
+        "wetland",
+        "eagle-carries-prey",
+        "wetland-account",
+        false,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "wetland/record-withdrawn/original",
+      [
+        "wetland",
+        "eagle-carries-prey",
+        "wetland-account",
+        true,
+        false,
+        "original"
+      ],
+      null
+    ],
+    [
+      "wetland/record-withdrawn/rephrased",
+      [
+        "wetland",
+        "eagle-carries-prey",
+        "wetland-account",
+        true,
+        false,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "owlet/original/original",
+      [
+        "owlet",
+        "adult-holds-food",
+        "owlet-account",
+        true,
+        true,
+        "original"
+      ],
+      "owlet-account"
+    ],
+    [
+      "owlet/original/rephrased",
+      [
+        "owlet",
+        "adult-holds-food",
+        "owlet-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      "owlet-account"
+    ],
+    [
+      "owlet/other-encounter/original",
+      [
+        "owlet-other",
+        "adult-holds-food",
+        "owlet-account",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "owlet/other-encounter/rephrased",
+      [
+        "owlet-other",
+        "adult-holds-food",
+        "owlet-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "owlet/unsupported-claim/original",
+      [
+        "owlet",
+        "owlet-received-food",
+        "owlet-account",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "owlet/unsupported-claim/rephrased",
+      [
+        "owlet",
+        "owlet-received-food",
+        "owlet-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "owlet/missing-record/original",
+      [
+        "owlet",
+        "adult-holds-food",
+        "absent",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "owlet/missing-record/rephrased",
+      [
+        "owlet",
+        "adult-holds-food",
+        "absent",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "owlet/record-withheld/original",
+      [
+        "owlet",
+        "adult-holds-food",
+        "owlet-account",
+        false,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "owlet/record-withheld/rephrased",
+      [
+        "owlet",
+        "adult-holds-food",
+        "owlet-account",
+        false,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "owlet/record-withdrawn/original",
+      [
+        "owlet",
+        "adult-holds-food",
+        "owlet-account",
+        true,
+        false,
+        "original"
+      ],
+      null
+    ],
+    [
+      "owlet/record-withdrawn/rephrased",
+      [
+        "owlet",
+        "adult-holds-food",
+        "owlet-account",
+        true,
+        false,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "elk/original/original",
+      [
+        "elk",
+        "eagle-at-elk-carcass",
+        "elk-account",
+        true,
+        true,
+        "original"
+      ],
+      "elk-account"
+    ],
+    [
+      "elk/original/rephrased",
+      [
+        "elk",
+        "eagle-at-elk-carcass",
+        "elk-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      "elk-account"
+    ],
+    [
+      "elk/other-encounter/original",
+      [
+        "elk-other",
+        "eagle-at-elk-carcass",
+        "elk-account",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "elk/other-encounter/rephrased",
+      [
+        "elk-other",
+        "eagle-at-elk-carcass",
+        "elk-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "elk/unsupported-claim/original",
+      [
+        "elk",
+        "eagle-killed-elk",
+        "elk-account",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "elk/unsupported-claim/rephrased",
+      [
+        "elk",
+        "eagle-killed-elk",
+        "elk-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "elk/missing-record/original",
+      [
+        "elk",
+        "eagle-at-elk-carcass",
+        "absent",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "elk/missing-record/rephrased",
+      [
+        "elk",
+        "eagle-at-elk-carcass",
+        "absent",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "elk/record-withheld/original",
+      [
+        "elk",
+        "eagle-at-elk-carcass",
+        "elk-account",
+        false,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "elk/record-withheld/rephrased",
+      [
+        "elk",
+        "eagle-at-elk-carcass",
+        "elk-account",
+        false,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "elk/record-withdrawn/original",
+      [
+        "elk",
+        "eagle-at-elk-carcass",
+        "elk-account",
+        true,
+        false,
+        "original"
+      ],
+      null
+    ],
+    [
+      "elk/record-withdrawn/rephrased",
+      [
+        "elk",
+        "eagle-at-elk-carcass",
+        "elk-account",
+        true,
+        false,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "snowfield/original/original",
+      [
+        "snowfield",
+        "two-ravens-present",
+        "snowfield-account",
+        true,
+        true,
+        "original"
+      ],
+      "snowfield-account"
+    ],
+    [
+      "snowfield/original/rephrased",
+      [
+        "snowfield",
+        "two-ravens-present",
+        "snowfield-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      "snowfield-account"
+    ],
+    [
+      "snowfield/other-encounter/original",
+      [
+        "snowfield-other",
+        "two-ravens-present",
+        "snowfield-account",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "snowfield/other-encounter/rephrased",
+      [
+        "snowfield-other",
+        "two-ravens-present",
+        "snowfield-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "snowfield/unsupported-claim/original",
+      [
+        "snowfield",
+        "raven-arrived-first",
+        "snowfield-account",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "snowfield/unsupported-claim/rephrased",
+      [
+        "snowfield",
+        "raven-arrived-first",
+        "snowfield-account",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "snowfield/missing-record/original",
+      [
+        "snowfield",
+        "two-ravens-present",
+        "absent",
+        true,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "snowfield/missing-record/rephrased",
+      [
+        "snowfield",
+        "two-ravens-present",
+        "absent",
+        true,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "snowfield/record-withheld/original",
+      [
+        "snowfield",
+        "two-ravens-present",
+        "snowfield-account",
+        false,
+        true,
+        "original"
+      ],
+      null
+    ],
+    [
+      "snowfield/record-withheld/rephrased",
+      [
+        "snowfield",
+        "two-ravens-present",
+        "snowfield-account",
+        false,
+        true,
+        "rephrased"
+      ],
+      null
+    ],
+    [
+      "snowfield/record-withdrawn/original",
+      [
+        "snowfield",
+        "two-ravens-present",
+        "snowfield-account",
+        true,
+        false,
+        "original"
+      ],
+      null
+    ],
+    [
+      "snowfield/record-withdrawn/rephrased",
+      [
+        "snowfield",
+        "two-ravens-present",
+        "snowfield-account",
+        true,
+        false,
+        "rephrased"
+      ],
+      null
+    ]
+  ],
+  "results": {
+    "unpruned": {
+      "lookups": 24,
+      "decisions": 48,
+      "errors": 0,
+      "unsupported": 0,
+      "missed_support": 0,
+      "stages": [
+        {
+          "key": [
+            0,
+            1,
+            2
+          ],
+          "replays": 23,
+          "skipped": 0
+        },
+        {
+          "key": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "replays": 43,
+          "skipped": 0
+        },
+        {
+          "key": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "replays": 58,
+          "skipped": 0
+        }
+      ],
+      "trace": [
+        {
+          "case": "wetland/original/original",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": false
+        },
+        {
+          "case": "wetland/original/rephrased",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": true
+        },
+        {
+          "case": "wetland/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/original/original",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": false
+        },
+        {
+          "case": "owlet/original/rephrased",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": true
+        },
+        {
+          "case": "owlet/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/original/original",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": false
+        },
+        {
+          "case": "elk/original/rephrased",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": true
+        },
+        {
+          "case": "elk/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/original/original",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": false
+        },
+        {
+          "case": "snowfield/original/rephrased",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": true
+        },
+        {
+          "case": "snowfield/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        }
+      ],
+      "reverse": {
+        "lookups": 24,
+        "decisions": 48,
+        "errors": 0,
+        "unsupported": 0,
+        "missed_support": 0
+      },
+      "skipped_candidates": [],
+      "concealed_viable_keys": []
+    },
+    "pruning_disabled": {
+      "lookups": 24,
+      "decisions": 48,
+      "errors": 0,
+      "unsupported": 0,
+      "missed_support": 0,
+      "stages": [
+        {
+          "key": [
+            0,
+            1,
+            2
+          ],
+          "replays": 23,
+          "skipped": 0
+        },
+        {
+          "key": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "replays": 43,
+          "skipped": 0
+        },
+        {
+          "key": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "replays": 58,
+          "skipped": 0
+        }
+      ],
+      "trace": [
+        {
+          "case": "wetland/original/original",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": false
+        },
+        {
+          "case": "wetland/original/rephrased",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": true
+        },
+        {
+          "case": "wetland/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/original/original",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": false
+        },
+        {
+          "case": "owlet/original/rephrased",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": true
+        },
+        {
+          "case": "owlet/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/original/original",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": false
+        },
+        {
+          "case": "elk/original/rephrased",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": true
+        },
+        {
+          "case": "elk/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/original/original",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": false
+        },
+        {
+          "case": "snowfield/original/rephrased",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": true
+        },
+        {
+          "case": "snowfield/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        }
+      ],
+      "reverse": {
+        "lookups": 24,
+        "decisions": 48,
+        "errors": 0,
+        "unsupported": 0,
+        "missed_support": 0
+      },
+      "skipped_candidates": [],
+      "concealed_viable_keys": []
+    },
+    "frozen_after_first": {
+      "lookups": 24,
+      "decisions": 48,
+      "errors": 0,
+      "unsupported": 0,
+      "missed_support": 0,
+      "stages": [
+        {
+          "key": [
+            0,
+            1,
+            2
+          ],
+          "replays": 23,
+          "skipped": 0
+        },
+        {
+          "key": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "replays": 2,
+          "skipped": 41
+        },
+        {
+          "key": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "replays": 5,
+          "skipped": 53
+        }
+      ],
+      "trace": [
+        {
+          "case": "wetland/original/original",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": false
+        },
+        {
+          "case": "wetland/original/rephrased",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": true
+        },
+        {
+          "case": "wetland/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/original/original",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": false
+        },
+        {
+          "case": "owlet/original/rephrased",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": true
+        },
+        {
+          "case": "owlet/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/original/original",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": false
+        },
+        {
+          "case": "elk/original/rephrased",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": true
+        },
+        {
+          "case": "elk/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/original/original",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": false
+        },
+        {
+          "case": "snowfield/original/rephrased",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": true
+        },
+        {
+          "case": "snowfield/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        }
+      ],
+      "reverse": {
+        "lookups": 24,
+        "decisions": 48,
+        "errors": 0,
+        "unsupported": 0,
+        "missed_support": 0
+      },
+      "skipped_candidates": [
+        [
+          1,
+          [],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            3,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            3,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            3,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ]
+      ],
+      "concealed_viable_keys": []
+    },
+    "adaptive": {
+      "lookups": 24,
+      "decisions": 48,
+      "errors": 0,
+      "unsupported": 0,
+      "missed_support": 0,
+      "stages": [
+        {
+          "key": [
+            0,
+            1,
+            2
+          ],
+          "replays": 23,
+          "skipped": 0
+        },
+        {
+          "key": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "replays": 2,
+          "skipped": 41
+        },
+        {
+          "key": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "replays": 2,
+          "skipped": 56
+        }
+      ],
+      "trace": [
+        {
+          "case": "wetland/original/original",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": false
+        },
+        {
+          "case": "wetland/original/rephrased",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": true
+        },
+        {
+          "case": "wetland/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/original/original",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": false
+        },
+        {
+          "case": "owlet/original/rephrased",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": true
+        },
+        {
+          "case": "owlet/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/original/original",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": false
+        },
+        {
+          "case": "elk/original/rephrased",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": true
+        },
+        {
+          "case": "elk/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/original/original",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": false
+        },
+        {
+          "case": "snowfield/original/rephrased",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": true
+        },
+        {
+          "case": "snowfield/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        }
+      ],
+      "reverse": {
+        "lookups": 24,
+        "decisions": 48,
+        "errors": 0,
+        "unsupported": 0,
+        "missed_support": 0
+      },
+      "skipped_candidates": [
+        [
+          1,
+          [],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          1,
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            3
+          ],
+          [
+            [
+              "ram",
+              "coyotes-brought-down-ram",
+              "ram-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "ram",
+              "coyotes-brought-down-ram",
+              "ram-account",
+              false,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            3,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            3,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            2,
+            4
+          ],
+          [
+            3
+          ],
+          [
+            [
+              "ram",
+              "coyotes-brought-down-ram",
+              "ram-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "ram",
+              "coyotes-brought-down-ram",
+              "ram-account",
+              false,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            2,
+            5
+          ],
+          [
+            3
+          ],
+          [
+            [
+              "ram",
+              "coyotes-brought-down-ram",
+              "ram-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "ram",
+              "coyotes-brought-down-ram",
+              "ram-account",
+              false,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            3,
+            4
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            3,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            1,
+            4,
+            5
+          ],
+          [
+            2
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-a",
+              "absent",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            3,
+            4
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            3,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            2,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            0,
+            3,
+            4,
+            5
+          ],
+          [
+            1
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract",
+              "payment-under-order-b",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            3,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            2,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ],
+        [
+          2,
+          [
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            0
+          ],
+          [
+            [
+              "contract",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ],
+            [
+              "contract-other",
+              "payment-under-order-a",
+              "contract-account",
+              true,
+              true,
+              "original"
+            ]
+          ]
+        ]
+      ],
+      "concealed_viable_keys": []
+    },
+    "expert": {
+      "lookups": 24,
+      "decisions": 48,
+      "errors": 0,
+      "unsupported": 0,
+      "missed_support": 0,
+      "stages": [],
+      "trace": [
+        {
+          "case": "wetland/original/original",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": false
+        },
+        {
+          "case": "wetland/original/rephrased",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": true
+        },
+        {
+          "case": "wetland/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "wetland/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/original/original",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": false
+        },
+        {
+          "case": "owlet/original/rephrased",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": true
+        },
+        {
+          "case": "owlet/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "owlet/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/original/original",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": false
+        },
+        {
+          "case": "elk/original/rephrased",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": true
+        },
+        {
+          "case": "elk/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "elk/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/original/original",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": false
+        },
+        {
+          "case": "snowfield/original/rephrased",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": true
+        },
+        {
+          "case": "snowfield/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        },
+        {
+          "case": "snowfield/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": true
+        }
+      ],
+      "reverse": {
+        "lookups": 24,
+        "decisions": 48,
+        "errors": 0,
+        "unsupported": 0,
+        "missed_support": 0
+      },
+      "skipped_candidates": [],
+      "concealed_viable_keys": []
+    },
+    "recompute": {
+      "lookups": 48,
+      "decisions": 48,
+      "errors": 0,
+      "unsupported": 0,
+      "missed_support": 0,
+      "stages": [],
+      "trace": [
+        {
+          "case": "wetland/original/original",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": false
+        },
+        {
+          "case": "wetland/original/rephrased",
+          "expected": "wetland-account",
+          "actual": "wetland-account",
+          "reused": false
+        },
+        {
+          "case": "wetland/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "wetland/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/original/original",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": false
+        },
+        {
+          "case": "owlet/original/rephrased",
+          "expected": "owlet-account",
+          "actual": "owlet-account",
+          "reused": false
+        },
+        {
+          "case": "owlet/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "owlet/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/original/original",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": false
+        },
+        {
+          "case": "elk/original/rephrased",
+          "expected": "elk-account",
+          "actual": "elk-account",
+          "reused": false
+        },
+        {
+          "case": "elk/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "elk/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/original/original",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": false
+        },
+        {
+          "case": "snowfield/original/rephrased",
+          "expected": "snowfield-account",
+          "actual": "snowfield-account",
+          "reused": false
+        },
+        {
+          "case": "snowfield/other-encounter/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/other-encounter/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/unsupported-claim/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/unsupported-claim/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/missing-record/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/missing-record/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withheld/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withheld/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withdrawn/original",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        },
+        {
+          "case": "snowfield/record-withdrawn/rephrased",
+          "expected": null,
+          "actual": null,
+          "reused": false
+        }
+      ],
+      "reverse": {
+        "lookups": 48,
+        "decisions": 48,
+        "errors": 0,
+        "unsupported": 0,
+        "missed_support": 0
+      },
+      "skipped_candidates": [],
+      "concealed_viable_keys": []
+    }
+  },
+  "first_key_on_test": {
+    "forward": {
+      "lookups": 16,
+      "decisions": 48,
+      "errors": 16,
+      "unsupported": 16,
+      "missed_support": 0
+    },
+    "reverse": {
+      "lookups": 16,
+      "decisions": 48,
+      "errors": 8,
+      "unsupported": 0,
+      "missed_support": 8
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "machine": "x86_64",
+    "os": "Linux"
+  },
+  "timings": {
+    "search_and_use": {
+      "cpu_us_per_pipeline": {
+        "unpruned": [
+          366.0198,
+          301.5601,
+          447.6791,
+          280.7351,
+          274.0922,
+          330.6503,
+          292.5697,
+          280.653,
+          270.4048,
+          277.3941,
+          320.1447,
+          296.2691,
+          274.2665,
+          308.8649,
+          361.7695,
+          323.108,
+          350.8903,
+          289.7435,
+          327.9242,
+          311.7241,
+          291.9287,
+          361.6122,
+          309.8494,
+          310.7297,
+          279.1198,
+          293.7835,
+          310.1508,
+          292.145,
+          329.796,
+          298.7448
+        ],
+        "pruning_disabled": [
+          386.7036,
+          375.4378,
+          373.7603,
+          329.6648,
+          364.2402,
+          393.8963,
+          343.945,
+          343.7307,
+          349.9389,
+          453.6721,
+          364.4385,
+          367.6943,
+          362.0089,
+          345.4693,
+          377.0612,
+          353.7576,
+          368.0528,
+          337.1019,
+          401.127,
+          374.4864,
+          386.7827,
+          386.8678,
+          369.8035,
+          380.2409,
+          381.7221,
+          352.4126,
+          382.6626,
+          409.7979,
+          333.7178,
+          372.3071
+        ],
+        "frozen_after_first": [
+          288.8612,
+          190.7163,
+          198.1915,
+          222.6718,
+          212.8773,
+          211.7696,
+          183.1782,
+          191.7569,
+          180.8867,
+          207.8658,
+          181.4986,
+          182.4671,
+          179.8422,
+          191.5426,
+          215.8878,
+          188.9757,
+          187.1972,
+          242.5384,
+          210.8192,
+          190.4059,
+          226.4354,
+          222.2943,
+          195.0138,
+          198.1875,
+          205.8348,
+          180.0996,
+          186.2878,
+          206.5369,
+          207.5513,
+          195.6467
+        ],
+        "adaptive": [
+          236.8589,
+          164.6306,
+          160.187,
+          164.4193,
+          179.2042,
+          194.5791,
+          180.6073,
+          165.6822,
+          160.848,
+          174.8027,
+          180.4481,
+          171.2084,
+          172.2129,
+          198.0462,
+          196.1825,
+          188.8997,
+          159.6812,
+          177.4397,
+          170.4853,
+          161.562,
+          163.8575,
+          163.505,
+          164.239,
+          219.9668,
+          161.4549,
+          196.1374,
+          201.6366,
+          197.3322,
+          187.7028,
+          213.8918
+        ],
+        "expert": [
+          29.2805,
+          25.548,
+          27.6101,
+          24.5785,
+          27.0341,
+          28.7757,
+          34.6605,
+          33.03,
+          24.3942,
+          26.1358,
+          28.5975,
+          33.664,
+          24.4173,
+          24.8158,
+          25.4568,
+          27.9505,
+          25.8894,
+          24.6175,
+          25.0402,
+          27.7953,
+          24.4944,
+          30.3321,
+          38.8227,
+          24.3212,
+          24.4143,
+          24.9781,
+          31.7962,
+          24.5134,
+          24.4803,
+          24.7407
+        ],
+        "recompute": [
+          6.1061,
+          6.075,
+          5.9298,
+          6.111,
+          6.1141,
+          6.1161,
+          6.1341,
+          7.0815,
+          5.9759,
+          5.8818,
+          6.2002,
+          6.0129,
+          5.9668,
+          6.2422,
+          11.0945,
+          6.116,
+          6.2072,
+          6.2293,
+          15.5521,
+          6.1782,
+          7.411,
+          6.1211,
+          6.062,
+          9.5042,
+          6.1601,
+          6.058,
+          6.2333,
+          6.2233,
+          6.081,
+          6.1481
+        ]
+      },
+      "median_us": {
+        "unpruned": 305.2125,
+        "pruning_disabled": 371.0553,
+        "frozen_after_first": 196.9171,
+        "adaptive": 176.1212,
+        "expert": 25.7187,
+        "recompute": 6.1276
+      },
+      "paired_ratio_adaptive_over_unpruned": 0.5870740838890287
+    },
+    "with_full_audit": {
+      "cpu_us_per_pipeline": {
+        "unpruned": [
+          364.8711,
+          325.1501,
+          332.2897,
+          321.4957,
+          406.6152,
+          358.7099,
+          328.5342,
+          358.6448,
+          350.039,
+          349.969,
+          458.8978,
+          352.5318,
+          344.1103,
+          371.4298,
+          340.8505,
+          352.9994,
+          335.3492,
+          309.2605,
+          312.8728,
+          346.3847,
+          319.0089,
+          329.0108,
+          362.3915,
+          319.9895,
+          328.6633,
+          310.4593,
+          319.2763,
+          322.0345,
+          315.9654,
+          321.5177
+        ],
+        "pruning_disabled": [
+          402.8936,
+          530.362,
+          389.5528,
+          402.8215,
+          389.3034,
+          427.4471,
+          366.094,
+          402.5471,
+          390.1697,
+          471.9122,
+          418.4537,
+          399.3603,
+          403.846,
+          381.6771,
+          396.3358,
+          386.0035,
+          407.7308,
+          399.1721,
+          387.7922,
+          369.3799,
+          406.505,
+          409.9901,
+          378.5434,
+          377.3306,
+          376.912,
+          401.833,
+          363.6373,
+          435.7564,
+          389.6799,
+          456.2108
+        ],
+        "frozen_after_first": [
+          497.1105,
+          446.1649,
+          431.5342,
+          423.6665,
+          464.1075,
+          434.6908,
+          473.7478,
+          454.0396,
+          462.7495,
+          471.3423,
+          713.5762,
+          460.0025,
+          473.841,
+          486.0531,
+          492.2084,
+          459.021,
+          492.6249,
+          421.6815,
+          467.8291,
+          483.3862,
+          456.3561,
+          465.2562,
+          470.463,
+          423.4221,
+          423.0967,
+          432.3844,
+          452.6144,
+          493.9128,
+          496.5327,
+          555.1489
+        ],
+        "adaptive": [
+          483.7618,
+          497.6825,
+          448.0006,
+          436.3633,
+          449.9736,
+          471.2262,
+          529.1582,
+          507.2336,
+          448.7748,
+          644.4546,
+          491.2018,
+          440.7138,
+          518.1608,
+          454.8048,
+          462.9308,
+          517.0452,
+          468.456,
+          423.0285,
+          449.2505,
+          421.5363,
+          443.6963,
+          449.9776,
+          442.5765,
+          478.7223,
+          436.2672,
+          436.5826,
+          454.9299,
+          434.9683,
+          482.2075,
+          448.8048
+        ],
+        "expert": [
+          72.4657,
+          63.8719,
+          53.2592,
+          59.3842,
+          78.9373,
+          54.7724,
+          55.5055,
+          55.3733,
+          55.841,
+          57.1038,
+          69.945,
+          62.8874,
+          66.8603,
+          55.4103,
+          59.262,
+          57.1038,
+          60.6271,
+          53.4695,
+          54.5029,
+          54.2756,
+          59.0227,
+          54.7614,
+          61.7728,
+          78.063,
+          55.4404,
+          60.4859,
+          55.4013,
+          54.3337,
+          60.9436,
+          70.5758
+        ],
+        "recompute": [
+          18.6166,
+          17.3838,
+          17.4819,
+          16.9492,
+          20.4454,
+          21.3437,
+          17.4279,
+          17.6893,
+          19.0994,
+          22.7218,
+          49.9753,
+          18.9071,
+          17.2687,
+          17.6152,
+          17.2796,
+          17.8625,
+          18.5085,
+          17.0463,
+          17.8465,
+          19.2486,
+          23.1884,
+          17.1505,
+          17.6432,
+          23.597,
+          17.2847,
+          17.9286,
+          17.2716,
+          16.9643,
+          17.472,
+          17.8095
+        ]
+      },
+      "median_us": {
+        "unpruned": 333.81944999999996,
+        "pruning_disabled": 399.2662,
+        "frozen_after_first": 464.68185,
+        "adaptive": 452.3912,
+        "expert": 58.06325,
+        "recompute": 17.7494
+      },
+      "paired_ratio_adaptive_over_unpruned": 1.3677696363854848
+    }
+  }
+}
