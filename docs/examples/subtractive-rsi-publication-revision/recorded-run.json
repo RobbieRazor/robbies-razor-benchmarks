@@ -1,0 +1,234 @@
+{
+  "version": "0.1.0",
+  "environment": {
+    "os": "Linux",
+    "architecture": "x86_64",
+    "python": "3.12.16",
+    "sqlite": "3.53.1"
+  },
+  "publication": [
+    {
+      "schedule": "unchanged",
+      "conditional": false,
+      "decision": [
+        2,
+        "supported"
+      ],
+      "first_write": [
+        [
+          2,
+          "supported",
+          2
+        ]
+      ],
+      "final_log": [
+        [
+          2,
+          "supported",
+          2
+        ]
+      ]
+    },
+    {
+      "schedule": "unchanged",
+      "conditional": true,
+      "decision": [
+        2,
+        "supported"
+      ],
+      "first_write": [
+        [
+          2,
+          "supported",
+          2
+        ]
+      ],
+      "final_log": [
+        [
+          2,
+          "supported",
+          2
+        ]
+      ]
+    },
+    {
+      "schedule": "withdraw_before_check",
+      "conditional": false,
+      "decision": [
+        3,
+        "unresolved"
+      ],
+      "first_write": [
+        [
+          3,
+          "unresolved",
+          3
+        ]
+      ],
+      "final_log": [
+        [
+          3,
+          "unresolved",
+          3
+        ]
+      ]
+    },
+    {
+      "schedule": "withdraw_before_check",
+      "conditional": true,
+      "decision": [
+        3,
+        "unresolved"
+      ],
+      "first_write": [
+        [
+          3,
+          "unresolved",
+          3
+        ]
+      ],
+      "final_log": [
+        [
+          3,
+          "unresolved",
+          3
+        ]
+      ]
+    },
+    {
+      "schedule": "withdraw_after_check",
+      "conditional": false,
+      "decision": [
+        2,
+        "supported"
+      ],
+      "first_write": [
+        [
+          2,
+          "supported",
+          3
+        ]
+      ],
+      "final_log": [
+        [
+          2,
+          "supported",
+          3
+        ]
+      ]
+    },
+    {
+      "schedule": "withdraw_after_check",
+      "conditional": true,
+      "decision": [
+        2,
+        "supported"
+      ],
+      "first_write": [],
+      "final_log": [
+        [
+          3,
+          "unresolved",
+          3
+        ]
+      ]
+    }
+  ],
+  "unchanged_read_timing": {
+    "clock": "perf_counter_ns",
+    "unit": "elapsed ns per decision",
+    "seed": 760,
+    "calls_per_block": 1000,
+    "paired_blocks": [
+      {
+        "reread": 1906.745,
+        "guard": 5426.432
+      },
+      {
+        "guard": 5130.676,
+        "reread": 2070.822
+      },
+      {
+        "reread": 1935.198,
+        "guard": 5585.292
+      },
+      {
+        "reread": 1885.473,
+        "guard": 5318.53
+      },
+      {
+        "reread": 1910.431,
+        "guard": 5249.216
+      },
+      {
+        "guard": 5315.516,
+        "reread": 1876.43
+      },
+      {
+        "guard": 5199.38,
+        "reread": 1873.655
+      },
+      {
+        "guard": 5064.637,
+        "reread": 1855.357
+      },
+      {
+        "guard": 5332.161,
+        "reread": 1845.052
+      },
+      {
+        "reread": 1882.87,
+        "guard": 5615.527
+      },
+      {
+        "guard": 5355.185,
+        "reread": 1888.238
+      },
+      {
+        "reread": 1984.843,
+        "guard": 5235.845
+      },
+      {
+        "reread": 1942.98,
+        "guard": 5455.086
+      },
+      {
+        "reread": 1900.997,
+        "guard": 5340.613
+      },
+      {
+        "guard": 5007.12,
+        "reread": 1854.637
+      },
+      {
+        "reread": 1864.942,
+        "guard": 5199.501
+      },
+      {
+        "guard": 5309.987,
+        "reread": 2029.77
+      },
+      {
+        "reread": 1900.156,
+        "guard": 5424.039
+      },
+      {
+        "guard": 5211.409,
+        "reread": 1851.271
+      },
+      {
+        "reread": 1888.478,
+        "guard": 5298.48
+      },
+      {
+        "guard": 5273.582,
+        "reread": 1956.239
+      }
+    ],
+    "summary": {
+      "median_reread_ns": 1888.478,
+      "median_guard_ns": 5309.987,
+      "median_paired_guard_over_reread": 2.807587314331594
+    }
+  }
+}
