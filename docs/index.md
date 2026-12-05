@@ -881,6 +881,8 @@ When verification required recalculating every skipped reply, direct review used
 
 [When does verified reuse pay for itself?](examples/subtractive-rsi-retail-audit-economics/README.md) follows the same 800 synthetic replies through six audit rates. At 25% sampling, fixing only the sampled errors left an average of 25.65 wrong replies. Rechecking the affected queue after a mismatch corrected every reply in all 400 sampling runs, though direct recalculation used less CPU at every tested rate. In a separate search across ten policy changes, rechecking the evidence for earlier skips reduced full candidate tests from 49 to 23 and used 5.3–5.5% less CPU than resetting. The report includes the audit cost chart, raw results, and a runnable Python guard.
 
+[Can two customers receive the same return decision?](examples/subtractive-rsi-receipt-admission/README.md) tests a shortcut that groups returns by days since purchase. The shortcut worked during a receipt waiver and failed when receipts were required. When the evaluator saw only returns with receipts, its contradiction check approved unsafe shortcuts four times. Checking whether all expected return types were represented prevented all four approvals. The tradeoff was measurable: the evaluator deferred 12 of 24 decisions, including eight cases where reuse would have been valid.
+
 ## Benchmark Overview
 
 [`../benchmarks/README.md`](../benchmarks/README.md)
