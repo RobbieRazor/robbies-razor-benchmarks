@@ -883,6 +883,8 @@ When verification required recalculating every skipped reply, direct review used
 
 [Can two customers receive the same return decision?](examples/subtractive-rsi-receipt-admission/README.md) tests a shortcut that groups returns by days since purchase. The shortcut worked during a receipt waiver and failed when receipts were required. When the evaluator saw only returns with receipts, its contradiction check approved unsafe shortcuts four times. Checking whether all expected return types were represented prevented all four approvals. The tradeoff was measurable: the evaluator deferred 12 of 24 decisions, including eight cases where reuse would have been valid.
 
+[Can three reused return decisions pay for a spot check?](examples/subtractive-rsi-retail-model-cost/README.md) compares direct and guarded model review on eight synthetic retail returns. Both methods answered all eight correctly. Guarded review rechecked four returns affected by the policy change, spot-checked one saved reply, and reused three. That took five model generations versus eight for direct review. Estimated generation cost fell from $0.00011290 to $0.00007150, a 36.67% reduction on this run. The estimate excludes local processing and eight preliminary token-count requests.
+
 ## Benchmark Overview
 
 [`../benchmarks/README.md`](../benchmarks/README.md)
