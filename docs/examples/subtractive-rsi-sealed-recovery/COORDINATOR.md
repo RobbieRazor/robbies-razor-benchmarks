@@ -1,0 +1,30 @@
+# Independent coordinator instructions
+
+Before any selection, obtain a clean checkout at the public freeze commit. Record its full 40-character SHA and verify SHA256SUMS. Keep the complete private archive outside the checkout. The policy developer must have no access to the sampling frame, schedule or grading output until the run is locked. The photographer may supply source notes, but independence of selection and execution should be disclosed. A coordinator may conduct a synthetic rehearsal with the development command. Such a rehearsal cannot establish transfer to field records.
+
+## Select privately after the freeze
+
+1. Define the date range and collection of unpublished notes before reading them for test selection. Record it privately with the hardware, Python and system configuration. Exclude prior public, pilot, chat and development encounters, including related fox, raptor and contract records. Group all bursts, captions and overlapping notes from the same outing together. Eligible groups must support at least one source-backed claim and permit 10–80 structured rows through genuine claims and controlled variants. Record a count and reasons for exclusions. Use a private random ordering of eligible groups, drawn once, and take the first 12. Keep the ordering and inventory privately. If there are fewer than 12, record feasibility and pause the sealed trial. Adjusting the sample size requires a new public protocol before sampling.
+2. Work with a reviewer to identify which original record supports each claim. Preserve all raw text, evidence links, limitations and coding decisions privately. Use opaque codes. Every supported label must identify the source that actually supports it. Use null for unresolved claims. Distinguish source-derived and constructed rows in the private ledger. A withdrawal always means withdrawing support for a claim. It does not mean an animal failed to do something. A source-backed account of a miss is positive evidence for the claim that the animal missed.
+3. For consistent construction use up to the first eight supported source/claim associations in original note order per group. For each create ten rows, one in each batch. Start with the matched source and a supported label. In the second batch use the same claim in another wording. In batches 3–5 change respectively the encounter, claim or source. For each changed field use the next distinct value of that field in the group’s selected associations in original note order, wrapping around the list. If none exists, use a synthetic unmatched code. Adjudicate whether the new association is supported against the original records, retaining naturally supported alternatives. In batch 6 revoke permission for this row. In batch 7 mark the source outdated. In batches 8–10 use alternate wording for the changed encounter, claim, and source cases. Maintain consistent neutral codes and identical field meanings. Check the variants with the reviewer. Never label a genuinely supported alternate as unsupported. Use a consistent synthetic code per field and group where no real alternative exists. The layouts are standardized perturbations, and their common structure limits generalization. Record the number of distinct evidence patterns beyond code renaming. If all groups have identical patterns, describe the result as an implementation test of that pattern. Additional private coding details are outside the timed pipeline.
+4. Store groups.json as a JSON list of 12 objects. Each object has group and batches. Each batch is a list of rows. Each row is [fields, answer]. Supply six short strings in order for the encounter, claim, source, permission, currency and wording. Use yes/no for flags and plain/alt for wording. Answer is the source code or JSON null. Codes contain only ASCII letters, digits, underscore or hyphen and are at most 48 characters. Namespace encounter and source codes by group. Avoid DEV prefixes for real groups. A single supported row can look like the following example.
+
+```json
+[["G01E1", "C1", "G01S1", "yes", "yes", "plain"], "G01S1"]
+```
+
+5. Use prepare.py once to draw the schedule. Record SHA-256 of the input, output and frozen commit in a dated private record before collection. Keep the corpus byte-identical for all arms. The program can validate format and disjoint IDs. The coordinator must certify provenance and absence of overlap with prior work. No hidden data is included in the public package.
+
+## Execute and grade once
+
+From the frozen study directory, replace the private directory and commit placeholders below. The private directory should already exist. Keep it outside the Git checkout. Verify the checkout commit matches the recorded public freeze and the working tree is clean. On macOS use shasum -a 256 -c SHA256SUMS. Check directory contents before execution. Keep the runner offline. File permissions and the separation of roles are managed by the coordinator. The program supplies each method only the current snapshot and runs all algorithms in one local process. The coordinator is responsible for isolating the grading environment.
+
+```sh
+private="/absolute/path/to/private-directory"
+freeze="paste-the-40-character-merge-commit"
+python3 prepare.py "$private/groups.json" "$private/corpus.json"
+python3 run.py "$private/corpus.json" "$private/locked" --mode sealed --commit "$freeze"
+python3 grade.py "$private/corpus.json" "$private/locked" > "$private/grade.json"
+```
+
+Proceed to each command only after the previous one succeeds. The output directory must be new. The preparation command refuses to replace its output. The commit argument records provenance and does not contact GitHub. Retain start metadata, measured logs, completion digest and grading result. A failed run retains its partial output. Record the cause. Do not regenerate schedules or rerun a failed sealed attempt as though it were the first submission. Do not publish private groups, source codes, schedule, notes or logs. Share aggregate outcomes and a provenance statement after reviewing privacy and permissions.
