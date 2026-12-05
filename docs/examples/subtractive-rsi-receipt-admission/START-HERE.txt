@@ -1,0 +1,14 @@
+Receipt-waiver rule admission | v0.1.0
+
+1. Download razor-receipt-admission-v0.1.0.zip. Double-click the ZIP in Finder if your browser hasn't already expanded it.
+2. Open Terminal. With the extracted folder in Downloads, paste the whole line and press Return.
+
+cd "$HOME/Downloads/razor-receipt-admission-v0.1.0" && python3 -B verify.py
+
+3. The final line should read
+
+PASS: 24 rule decisions per arm, missing-evidence controls, witnesses and two recorded runs
+
+If the folder has a different name, type cd followed by a space in Terminal, drag the extracted folder from Finder onto the same line, and press Return. Then run python3 -B verify.py.
+
+The verifier checks file hashes, reruns every deterministic decision, checks the contradiction witnesses and compares both archived runs. Python 3.7 or later with its standard library is sufficient. No credentials or network access are needed.
