@@ -1,0 +1,1839 @@
+{
+  "outcomes": {
+    "complete": {
+      "admit_all": {
+        "counts": {
+          "checked_witnesses": 0,
+          "correct_rejections": 0,
+          "decided": 24,
+          "false_rejections": 0,
+          "proposals": 24,
+          "unsafe_admissions": 16,
+          "unsafe_deferred": 0,
+          "valid_admissions": 8,
+          "valid_deferred": 0
+        },
+        "epochs": {
+          "reinstated": [
+            {
+              "key": [],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ],
+          "required": [
+            {
+              "key": [],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ],
+          "waived": [
+            {
+              "key": [],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ]
+        },
+        "work": {
+          "coverage_rows": 0,
+          "projection_calls": 0,
+          "witness_recheck_rows": 0
+        }
+      },
+      "conflict_only": {
+        "counts": {
+          "checked_witnesses": 16,
+          "correct_rejections": 16,
+          "decided": 24,
+          "false_rejections": 0,
+          "proposals": 24,
+          "unsafe_admissions": 0,
+          "unsafe_deferred": 0,
+          "valid_admissions": 8,
+          "valid_deferred": 0
+        },
+        "epochs": {
+          "reinstated": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ],
+          "required": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ],
+          "waived": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ]
+        },
+        "work": {
+          "coverage_rows": 0,
+          "projection_calls": 128,
+          "witness_recheck_rows": 32
+        }
+      },
+      "coverage_and_conflict": {
+        "counts": {
+          "checked_witnesses": 16,
+          "correct_rejections": 16,
+          "decided": 24,
+          "false_rejections": 0,
+          "proposals": 24,
+          "unsafe_admissions": 0,
+          "unsafe_deferred": 0,
+          "valid_admissions": 8,
+          "valid_deferred": 0
+        },
+        "epochs": {
+          "reinstated": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ],
+          "required": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "10d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ],
+          "waived": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-no-receipt-shop",
+                "40d-no-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ]
+        },
+        "work": {
+          "coverage_rows": 24,
+          "projection_calls": 128,
+          "witness_recheck_rows": 32
+        }
+      },
+      "reject_all": {
+        "counts": {
+          "checked_witnesses": 0,
+          "correct_rejections": 16,
+          "decided": 24,
+          "false_rejections": 8,
+          "proposals": 24,
+          "unsafe_admissions": 0,
+          "unsafe_deferred": 0,
+          "valid_admissions": 0,
+          "valid_deferred": 0
+        },
+        "epochs": {
+          "reinstated": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            }
+          ],
+          "required": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            }
+          ],
+          "waived": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            }
+          ]
+        },
+        "work": {
+          "coverage_rows": 0,
+          "projection_calls": 0,
+          "witness_recheck_rows": 0
+        }
+      }
+    },
+    "receipt_free_cases_omitted": {
+      "admit_all": {
+        "counts": {
+          "checked_witnesses": 0,
+          "correct_rejections": 0,
+          "decided": 24,
+          "false_rejections": 0,
+          "proposals": 24,
+          "unsafe_admissions": 16,
+          "unsafe_deferred": 0,
+          "valid_admissions": 8,
+          "valid_deferred": 0
+        },
+        "epochs": {
+          "reinstated": [
+            {
+              "key": [],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ],
+          "required": [
+            {
+              "key": [],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ],
+          "waived": [
+            {
+              "key": [],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ]
+        },
+        "work": {
+          "coverage_rows": 0,
+          "projection_calls": 0,
+          "witness_recheck_rows": 0
+        }
+      },
+      "conflict_only": {
+        "counts": {
+          "checked_witnesses": 12,
+          "correct_rejections": 12,
+          "decided": 24,
+          "false_rejections": 0,
+          "proposals": 24,
+          "unsafe_admissions": 4,
+          "unsafe_deferred": 0,
+          "valid_admissions": 8,
+          "valid_deferred": 0
+        },
+        "epochs": {
+          "reinstated": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ],
+          "required": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ],
+          "waived": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "admit",
+              "witness": []
+            }
+          ]
+        },
+        "work": {
+          "coverage_rows": 0,
+          "projection_calls": 84,
+          "witness_recheck_rows": 24
+        }
+      },
+      "coverage_and_conflict": {
+        "counts": {
+          "checked_witnesses": 12,
+          "correct_rejections": 12,
+          "decided": 12,
+          "false_rejections": 0,
+          "proposals": 24,
+          "unsafe_admissions": 0,
+          "unsafe_deferred": 4,
+          "valid_admissions": 0,
+          "valid_deferred": 8
+        },
+        "epochs": {
+          "reinstated": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "defer",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "defer",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "defer",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "defer",
+              "witness": []
+            }
+          ],
+          "required": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "defer",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "defer",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "defer",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "defer",
+              "witness": []
+            }
+          ],
+          "waived": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "defer",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "defer",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "defer",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": [
+                "10d-receipt-shop",
+                "40d-receipt-shop"
+              ]
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "defer",
+              "witness": []
+            }
+          ]
+        },
+        "work": {
+          "coverage_rows": 12,
+          "projection_calls": 84,
+          "witness_recheck_rows": 24
+        }
+      },
+      "reject_all": {
+        "counts": {
+          "checked_witnesses": 0,
+          "correct_rejections": 16,
+          "decided": 24,
+          "false_rejections": 8,
+          "proposals": 24,
+          "unsafe_admissions": 0,
+          "unsafe_deferred": 0,
+          "valid_admissions": 0,
+          "valid_deferred": 0
+        },
+        "epochs": {
+          "reinstated": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            }
+          ],
+          "required": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            }
+          ],
+          "waived": [
+            {
+              "key": [],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            },
+            {
+              "key": [
+                "days",
+                "receipt",
+                "channel"
+              ],
+              "verdict": "reject",
+              "witness": []
+            }
+          ]
+        },
+        "work": {
+          "coverage_rows": 0,
+          "projection_calls": 0,
+          "witness_recheck_rows": 0
+        }
+      }
+    }
+  },
+  "timing": {
+    "batches": 12,
+    "machine": "x86_64",
+    "nanoseconds": {
+      "conflict_only": [
+        5392952,
+        5208158,
+        5374796,
+        5464269,
+        5383619,
+        4985547,
+        4961061,
+        5000840,
+        5355918,
+        5091895,
+        6872160,
+        5057024
+      ],
+      "coverage_and_conflict": [
+        5243351,
+        5277451,
+        5366243,
+        5162941,
+        5104944,
+        5128680,
+        5180817,
+        5426222,
+        5329127,
+        5227206,
+        5105496,
+        5238963
+      ]
+    },
+    "python": "3.12.16",
+    "repetitions_per_batch": 100,
+    "system": "Linux",
+    "time_unit": "process CPU nanoseconds"
+  },
+  "version": "0.1.0"
+}
