@@ -887,6 +887,8 @@ When verification required recalculating every skipped reply, direct review used
 
 [Can a checked caption go stale before publication?](examples/subtractive-rsi-publication-revision/README.md) tests what happens when an observer corrects the only note supporting a caption after review but before publication. An ordinary write published the stale decision. Requiring the source revision to match at the moment of writing blocked it, and a fresh read marked the claim as unresolved. When the short note stayed unchanged, direct rereading was faster than checking its authenticated revision.
 
+[When does reusing an alert save work?](examples/subtractive-rsi-alert-replays/README.md) compares alerts for five Boston Logan flights and five stocks. Checking only departure time or only the price band produced two stale alerts in each replay. Checking all fields used by each alert matched direct recalculation on all 10 refresh decisions in each replay. Across two iMac runs, the full check used 4.6–8.9% less local CPU than direct recalculation for flight alerts and 29.5–30.3% more for stock alerts.
+
 ## Benchmark Overview
 
 [`../benchmarks/README.md`](../benchmarks/README.md)
