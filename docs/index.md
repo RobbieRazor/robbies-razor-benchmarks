@@ -889,6 +889,8 @@ When verification required recalculating every skipped reply, direct review used
 
 [When does reusing an alert save work?](examples/subtractive-rsi-alert-replays/README.md) compares alerts for five Boston Logan flights and five stocks. Checking only departure time or only the price band produced two stale alerts in each replay. Checking all fields used by each alert matched direct recalculation on all 10 refresh decisions in each replay. Across two iMac runs, the full check used 4.6–8.9% less local CPU than direct recalculation for flight alerts and 29.5–30.3% more for stock alerts.
 
+[Does stock alert reuse pay when every alert stays the same?](examples/subtractive-rsi-stock-change-sweep/README.md) tests all 1,024 ways the volume flag could change across ten watchlist refresh decisions. Guarded reuse and direct rebuilding each matched all 10,240 expected decisions. Across two iMac runs and two Linux runs, rebuilding used less median CPU at every tested change rate. Even when all ten alerts qualified for reuse, the guard used 10.6–12.5% more CPU on the iMac and 1.6–3.4% more on Linux.
+
 ## Benchmark Overview
 
 [`../benchmarks/README.md`](../benchmarks/README.md)
