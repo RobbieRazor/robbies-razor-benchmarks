@@ -1,0 +1,1657 @@
+{
+  "utc": "2026-12-06T13:31:49.113113+00:00",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "upstream_sha256": "2f58b92303852a06e20d2bb08ef4f28c663f28a929b81d3cc31a2b761fa4e656",
+  "sweep_sha256": "9402c6a93ee09de117c1c8985771d8b3e4e85ef183fbc43628ee27e967d03cfc",
+  "seed": 76303,
+  "blocks": 20,
+  "replays_per_arm_per_level_per_block": 2520,
+  "fixtures_per_level": {
+    "0": 1,
+    "1": 10,
+    "2": 45,
+    "3": 120,
+    "4": 210,
+    "5": 252,
+    "6": 210,
+    "7": 120,
+    "8": 45,
+    "9": 10,
+    "10": 1
+  },
+  "exact_refreshes_per_arm": 10240,
+  "summary": [
+    {
+      "changes": 0,
+      "reused": 10,
+      "direct_us": 4.530753968253968,
+      "guard_us": 5.098809523809524,
+      "paired_ratio": 1.1246242149681787,
+      "guard_faster_blocks": 0
+    },
+    {
+      "changes": 1,
+      "reused": 9,
+      "direct_us": 4.550396825396825,
+      "guard_us": 5.286111111111111,
+      "paired_ratio": 1.160244944679678,
+      "guard_faster_blocks": 0
+    },
+    {
+      "changes": 2,
+      "reused": 8,
+      "direct_us": 4.611706349206349,
+      "guard_us": 5.463293650793651,
+      "paired_ratio": 1.1863124747814622,
+      "guard_faster_blocks": 0
+    },
+    {
+      "changes": 3,
+      "reused": 7,
+      "direct_us": 4.597023809523809,
+      "guard_us": 5.606944444444444,
+      "paired_ratio": 1.2179771417725096,
+      "guard_faster_blocks": 0
+    },
+    {
+      "changes": 4,
+      "reused": 6,
+      "direct_us": 4.606349206349207,
+      "guard_us": 5.7440476190476195,
+      "paired_ratio": 1.2457207509109096,
+      "guard_faster_blocks": 0
+    },
+    {
+      "changes": 5,
+      "reused": 5,
+      "direct_us": 4.606746031746032,
+      "guard_us": 5.874603174603175,
+      "paired_ratio": 1.2758081719054846,
+      "guard_faster_blocks": 0
+    },
+    {
+      "changes": 6,
+      "reused": 4,
+      "direct_us": 4.6136904761904765,
+      "guard_us": 5.980952380952381,
+      "paired_ratio": 1.3001300801460292,
+      "guard_faster_blocks": 0
+    },
+    {
+      "changes": 7,
+      "reused": 3,
+      "direct_us": 4.615079365079365,
+      "guard_us": 6.0853174603174605,
+      "paired_ratio": 1.3209550271328614,
+      "guard_faster_blocks": 0
+    },
+    {
+      "changes": 8,
+      "reused": 2,
+      "direct_us": 4.613888888888889,
+      "guard_us": 6.163095238095239,
+      "paired_ratio": 1.3388017961528056,
+      "guard_faster_blocks": 0
+    },
+    {
+      "changes": 9,
+      "reused": 1,
+      "direct_us": 4.595634920634921,
+      "guard_us": 6.279166666666667,
+      "paired_ratio": 1.3664039019576555,
+      "guard_faster_blocks": 0
+    },
+    {
+      "changes": 10,
+      "reused": 0,
+      "direct_us": 4.597023809523809,
+      "guard_us": 6.37718253968254,
+      "paired_ratio": 1.387319700484123,
+      "guard_faster_blocks": 0
+    }
+  ],
+  "samples": [
+    {
+      "block": 1,
+      "changes": 6,
+      "direct_first": true,
+      "direct_ns": 11137000,
+      "guard_ns": 14639000
+    },
+    {
+      "block": 1,
+      "changes": 9,
+      "direct_first": false,
+      "direct_ns": 11459000,
+      "guard_ns": 15597000
+    },
+    {
+      "block": 1,
+      "changes": 10,
+      "direct_first": true,
+      "direct_ns": 11322000,
+      "guard_ns": 15703000
+    },
+    {
+      "block": 1,
+      "changes": 8,
+      "direct_first": true,
+      "direct_ns": 11368000,
+      "guard_ns": 15211000
+    },
+    {
+      "block": 1,
+      "changes": 7,
+      "direct_first": false,
+      "direct_ns": 11407000,
+      "guard_ns": 15067000
+    },
+    {
+      "block": 1,
+      "changes": 1,
+      "direct_first": false,
+      "direct_ns": 11197000,
+      "guard_ns": 13076000
+    },
+    {
+      "block": 1,
+      "changes": 0,
+      "direct_first": true,
+      "direct_ns": 11177000,
+      "guard_ns": 12667000
+    },
+    {
+      "block": 1,
+      "changes": 3,
+      "direct_first": false,
+      "direct_ns": 11321000,
+      "guard_ns": 13788000
+    },
+    {
+      "block": 1,
+      "changes": 5,
+      "direct_first": false,
+      "direct_ns": 11385000,
+      "guard_ns": 14446000
+    },
+    {
+      "block": 1,
+      "changes": 4,
+      "direct_first": true,
+      "direct_ns": 11350000,
+      "guard_ns": 13949000
+    },
+    {
+      "block": 1,
+      "changes": 2,
+      "direct_first": true,
+      "direct_ns": 10802000,
+      "guard_ns": 12952000
+    },
+    {
+      "block": 2,
+      "changes": 6,
+      "direct_first": false,
+      "direct_ns": 11066000,
+      "guard_ns": 14402000
+    },
+    {
+      "block": 2,
+      "changes": 0,
+      "direct_first": false,
+      "direct_ns": 11046000,
+      "guard_ns": 12483000
+    },
+    {
+      "block": 2,
+      "changes": 1,
+      "direct_first": true,
+      "direct_ns": 11001000,
+      "guard_ns": 12907000
+    },
+    {
+      "block": 2,
+      "changes": 10,
+      "direct_first": false,
+      "direct_ns": 11177000,
+      "guard_ns": 15447000
+    },
+    {
+      "block": 2,
+      "changes": 7,
+      "direct_first": true,
+      "direct_ns": 11164000,
+      "guard_ns": 14851000
+    },
+    {
+      "block": 2,
+      "changes": 4,
+      "direct_first": false,
+      "direct_ns": 11631000,
+      "guard_ns": 14209000
+    },
+    {
+      "block": 2,
+      "changes": 5,
+      "direct_first": true,
+      "direct_ns": 11430000,
+      "guard_ns": 14516000
+    },
+    {
+      "block": 2,
+      "changes": 3,
+      "direct_first": true,
+      "direct_ns": 11427000,
+      "guard_ns": 13815000
+    },
+    {
+      "block": 2,
+      "changes": 8,
+      "direct_first": false,
+      "direct_ns": 11421000,
+      "guard_ns": 15277000
+    },
+    {
+      "block": 2,
+      "changes": 9,
+      "direct_first": true,
+      "direct_ns": 11398000,
+      "guard_ns": 15996000
+    },
+    {
+      "block": 2,
+      "changes": 2,
+      "direct_first": false,
+      "direct_ns": 12090000,
+      "guard_ns": 14147000
+    },
+    {
+      "block": 3,
+      "changes": 9,
+      "direct_first": false,
+      "direct_ns": 12193000,
+      "guard_ns": 16439000
+    },
+    {
+      "block": 3,
+      "changes": 7,
+      "direct_first": false,
+      "direct_ns": 12115000,
+      "guard_ns": 15835000
+    },
+    {
+      "block": 3,
+      "changes": 0,
+      "direct_first": true,
+      "direct_ns": 12044000,
+      "guard_ns": 13266000
+    },
+    {
+      "block": 3,
+      "changes": 5,
+      "direct_first": false,
+      "direct_ns": 12028000,
+      "guard_ns": 15217000
+    },
+    {
+      "block": 3,
+      "changes": 10,
+      "direct_first": true,
+      "direct_ns": 12003000,
+      "guard_ns": 16435000
+    },
+    {
+      "block": 3,
+      "changes": 6,
+      "direct_first": true,
+      "direct_ns": 12037000,
+      "guard_ns": 15513000
+    },
+    {
+      "block": 3,
+      "changes": 4,
+      "direct_first": true,
+      "direct_ns": 12043000,
+      "guard_ns": 14860000
+    },
+    {
+      "block": 3,
+      "changes": 2,
+      "direct_first": true,
+      "direct_ns": 11892000,
+      "guard_ns": 14091000
+    },
+    {
+      "block": 3,
+      "changes": 3,
+      "direct_first": false,
+      "direct_ns": 11876000,
+      "guard_ns": 14508000
+    },
+    {
+      "block": 3,
+      "changes": 1,
+      "direct_first": false,
+      "direct_ns": 11351000,
+      "guard_ns": 13617000
+    },
+    {
+      "block": 3,
+      "changes": 8,
+      "direct_first": true,
+      "direct_ns": 11394000,
+      "guard_ns": 15388000
+    },
+    {
+      "block": 4,
+      "changes": 8,
+      "direct_first": false,
+      "direct_ns": 11628000,
+      "guard_ns": 15459000
+    },
+    {
+      "block": 4,
+      "changes": 9,
+      "direct_first": true,
+      "direct_ns": 11281000,
+      "guard_ns": 15489000
+    },
+    {
+      "block": 4,
+      "changes": 10,
+      "direct_first": false,
+      "direct_ns": 11654000,
+      "guard_ns": 16001000
+    },
+    {
+      "block": 4,
+      "changes": 6,
+      "direct_first": false,
+      "direct_ns": 11682000,
+      "guard_ns": 15056000
+    },
+    {
+      "block": 4,
+      "changes": 0,
+      "direct_first": false,
+      "direct_ns": 11527000,
+      "guard_ns": 12853000
+    },
+    {
+      "block": 4,
+      "changes": 1,
+      "direct_first": true,
+      "direct_ns": 11572000,
+      "guard_ns": 13255000
+    },
+    {
+      "block": 4,
+      "changes": 7,
+      "direct_first": true,
+      "direct_ns": 11702000,
+      "guard_ns": 15274000
+    },
+    {
+      "block": 4,
+      "changes": 4,
+      "direct_first": false,
+      "direct_ns": 11668000,
+      "guard_ns": 14441000
+    },
+    {
+      "block": 4,
+      "changes": 5,
+      "direct_first": true,
+      "direct_ns": 11670000,
+      "guard_ns": 14791000
+    },
+    {
+      "block": 4,
+      "changes": 2,
+      "direct_first": false,
+      "direct_ns": 11669000,
+      "guard_ns": 13688000
+    },
+    {
+      "block": 4,
+      "changes": 3,
+      "direct_first": true,
+      "direct_ns": 11669000,
+      "guard_ns": 14058000
+    },
+    {
+      "block": 5,
+      "changes": 2,
+      "direct_first": true,
+      "direct_ns": 11625000,
+      "guard_ns": 13653000
+    },
+    {
+      "block": 5,
+      "changes": 1,
+      "direct_first": false,
+      "direct_ns": 11462000,
+      "guard_ns": 13321000
+    },
+    {
+      "block": 5,
+      "changes": 7,
+      "direct_first": false,
+      "direct_ns": 11546000,
+      "guard_ns": 15213000
+    },
+    {
+      "block": 5,
+      "changes": 5,
+      "direct_first": false,
+      "direct_ns": 11478000,
+      "guard_ns": 14734000
+    },
+    {
+      "block": 5,
+      "changes": 0,
+      "direct_first": true,
+      "direct_ns": 11387000,
+      "guard_ns": 12845000
+    },
+    {
+      "block": 5,
+      "changes": 3,
+      "direct_first": false,
+      "direct_ns": 11517000,
+      "guard_ns": 13963000
+    },
+    {
+      "block": 5,
+      "changes": 4,
+      "direct_first": true,
+      "direct_ns": 11325000,
+      "guard_ns": 14413000
+    },
+    {
+      "block": 5,
+      "changes": 6,
+      "direct_first": true,
+      "direct_ns": 11544000,
+      "guard_ns": 15088000
+    },
+    {
+      "block": 5,
+      "changes": 10,
+      "direct_first": true,
+      "direct_ns": 11594000,
+      "guard_ns": 16030000
+    },
+    {
+      "block": 5,
+      "changes": 8,
+      "direct_first": true,
+      "direct_ns": 11626000,
+      "guard_ns": 15607000
+    },
+    {
+      "block": 5,
+      "changes": 9,
+      "direct_first": false,
+      "direct_ns": 11571000,
+      "guard_ns": 15897000
+    },
+    {
+      "block": 6,
+      "changes": 0,
+      "direct_first": false,
+      "direct_ns": 11477000,
+      "guard_ns": 12972000
+    },
+    {
+      "block": 6,
+      "changes": 5,
+      "direct_first": true,
+      "direct_ns": 11685000,
+      "guard_ns": 14878000
+    },
+    {
+      "block": 6,
+      "changes": 10,
+      "direct_first": false,
+      "direct_ns": 11620000,
+      "guard_ns": 16125000
+    },
+    {
+      "block": 6,
+      "changes": 8,
+      "direct_first": false,
+      "direct_ns": 11607000,
+      "guard_ns": 15593000
+    },
+    {
+      "block": 6,
+      "changes": 4,
+      "direct_first": false,
+      "direct_ns": 11249000,
+      "guard_ns": 14572000
+    },
+    {
+      "block": 6,
+      "changes": 3,
+      "direct_first": true,
+      "direct_ns": 11328000,
+      "guard_ns": 13785000
+    },
+    {
+      "block": 6,
+      "changes": 2,
+      "direct_first": false,
+      "direct_ns": 11409000,
+      "guard_ns": 13460000
+    },
+    {
+      "block": 6,
+      "changes": 1,
+      "direct_first": true,
+      "direct_ns": 11347000,
+      "guard_ns": 13048000
+    },
+    {
+      "block": 6,
+      "changes": 7,
+      "direct_first": true,
+      "direct_ns": 11505000,
+      "guard_ns": 15143000
+    },
+    {
+      "block": 6,
+      "changes": 6,
+      "direct_first": false,
+      "direct_ns": 11490000,
+      "guard_ns": 14851000
+    },
+    {
+      "block": 6,
+      "changes": 9,
+      "direct_first": true,
+      "direct_ns": 11442000,
+      "guard_ns": 15645000
+    },
+    {
+      "block": 7,
+      "changes": 4,
+      "direct_first": true,
+      "direct_ns": 11606000,
+      "guard_ns": 14400000
+    },
+    {
+      "block": 7,
+      "changes": 6,
+      "direct_first": true,
+      "direct_ns": 11497000,
+      "guard_ns": 14906000
+    },
+    {
+      "block": 7,
+      "changes": 9,
+      "direct_first": false,
+      "direct_ns": 11459000,
+      "guard_ns": 15647000
+    },
+    {
+      "block": 7,
+      "changes": 3,
+      "direct_first": false,
+      "direct_ns": 11495000,
+      "guard_ns": 13931000
+    },
+    {
+      "block": 7,
+      "changes": 1,
+      "direct_first": false,
+      "direct_ns": 11416000,
+      "guard_ns": 13113000
+    },
+    {
+      "block": 7,
+      "changes": 0,
+      "direct_first": true,
+      "direct_ns": 11375000,
+      "guard_ns": 12696000
+    },
+    {
+      "block": 7,
+      "changes": 7,
+      "direct_first": false,
+      "direct_ns": 11933000,
+      "guard_ns": 15286000
+    },
+    {
+      "block": 7,
+      "changes": 2,
+      "direct_first": true,
+      "direct_ns": 11927000,
+      "guard_ns": 14123000
+    },
+    {
+      "block": 7,
+      "changes": 8,
+      "direct_first": true,
+      "direct_ns": 11915000,
+      "guard_ns": 15970000
+    },
+    {
+      "block": 7,
+      "changes": 5,
+      "direct_first": false,
+      "direct_ns": 11880000,
+      "guard_ns": 15178000
+    },
+    {
+      "block": 7,
+      "changes": 10,
+      "direct_first": true,
+      "direct_ns": 11862000,
+      "guard_ns": 16432000
+    },
+    {
+      "block": 8,
+      "changes": 2,
+      "direct_first": false,
+      "direct_ns": 11864000,
+      "guard_ns": 14091000
+    },
+    {
+      "block": 8,
+      "changes": 3,
+      "direct_first": true,
+      "direct_ns": 11851000,
+      "guard_ns": 14435000
+    },
+    {
+      "block": 8,
+      "changes": 9,
+      "direct_first": true,
+      "direct_ns": 11949000,
+      "guard_ns": 16358000
+    },
+    {
+      "block": 8,
+      "changes": 6,
+      "direct_first": false,
+      "direct_ns": 11910000,
+      "guard_ns": 15352000
+    },
+    {
+      "block": 8,
+      "changes": 10,
+      "direct_first": false,
+      "direct_ns": 11124000,
+      "guard_ns": 16184000
+    },
+    {
+      "block": 8,
+      "changes": 0,
+      "direct_first": false,
+      "direct_ns": 11241000,
+      "guard_ns": 12499000
+    },
+    {
+      "block": 8,
+      "changes": 7,
+      "direct_first": true,
+      "direct_ns": 11438000,
+      "guard_ns": 15181000
+    },
+    {
+      "block": 8,
+      "changes": 4,
+      "direct_first": false,
+      "direct_ns": 11543000,
+      "guard_ns": 14364000
+    },
+    {
+      "block": 8,
+      "changes": 1,
+      "direct_first": true,
+      "direct_ns": 11515000,
+      "guard_ns": 13322000
+    },
+    {
+      "block": 8,
+      "changes": 5,
+      "direct_first": true,
+      "direct_ns": 11597000,
+      "guard_ns": 14817000
+    },
+    {
+      "block": 8,
+      "changes": 8,
+      "direct_first": false,
+      "direct_ns": 11663000,
+      "guard_ns": 15519000
+    },
+    {
+      "block": 9,
+      "changes": 8,
+      "direct_first": true,
+      "direct_ns": 11646000,
+      "guard_ns": 15574000
+    },
+    {
+      "block": 9,
+      "changes": 10,
+      "direct_first": true,
+      "direct_ns": 11559000,
+      "guard_ns": 16003000
+    },
+    {
+      "block": 9,
+      "changes": 6,
+      "direct_first": true,
+      "direct_ns": 11623000,
+      "guard_ns": 15041000
+    },
+    {
+      "block": 9,
+      "changes": 4,
+      "direct_first": true,
+      "direct_ns": 11581000,
+      "guard_ns": 14489000
+    },
+    {
+      "block": 9,
+      "changes": 9,
+      "direct_first": false,
+      "direct_ns": 11606000,
+      "guard_ns": 15457000
+    },
+    {
+      "block": 9,
+      "changes": 5,
+      "direct_first": false,
+      "direct_ns": 11698000,
+      "guard_ns": 14875000
+    },
+    {
+      "block": 9,
+      "changes": 0,
+      "direct_first": true,
+      "direct_ns": 11523000,
+      "guard_ns": 12987000
+    },
+    {
+      "block": 9,
+      "changes": 2,
+      "direct_first": true,
+      "direct_ns": 11618000,
+      "guard_ns": 13808000
+    },
+    {
+      "block": 9,
+      "changes": 3,
+      "direct_first": false,
+      "direct_ns": 11592000,
+      "guard_ns": 14126000
+    },
+    {
+      "block": 9,
+      "changes": 7,
+      "direct_first": false,
+      "direct_ns": 11621000,
+      "guard_ns": 15367000
+    },
+    {
+      "block": 9,
+      "changes": 1,
+      "direct_first": false,
+      "direct_ns": 11475000,
+      "guard_ns": 13373000
+    },
+    {
+      "block": 10,
+      "changes": 10,
+      "direct_first": false,
+      "direct_ns": 11588000,
+      "guard_ns": 16111000
+    },
+    {
+      "block": 10,
+      "changes": 4,
+      "direct_first": false,
+      "direct_ns": 11542000,
+      "guard_ns": 14552000
+    },
+    {
+      "block": 10,
+      "changes": 1,
+      "direct_first": true,
+      "direct_ns": 11488000,
+      "guard_ns": 13368000
+    },
+    {
+      "block": 10,
+      "changes": 9,
+      "direct_first": true,
+      "direct_ns": 11570000,
+      "guard_ns": 15887000
+    },
+    {
+      "block": 10,
+      "changes": 3,
+      "direct_first": true,
+      "direct_ns": 11637000,
+      "guard_ns": 14133000
+    },
+    {
+      "block": 10,
+      "changes": 0,
+      "direct_first": false,
+      "direct_ns": 11553000,
+      "guard_ns": 12683000
+    },
+    {
+      "block": 10,
+      "changes": 6,
+      "direct_first": false,
+      "direct_ns": 11864000,
+      "guard_ns": 15300000
+    },
+    {
+      "block": 10,
+      "changes": 7,
+      "direct_first": true,
+      "direct_ns": 11765000,
+      "guard_ns": 15574000
+    },
+    {
+      "block": 10,
+      "changes": 5,
+      "direct_first": true,
+      "direct_ns": 11752000,
+      "guard_ns": 15080000
+    },
+    {
+      "block": 10,
+      "changes": 2,
+      "direct_first": false,
+      "direct_ns": 11706000,
+      "guard_ns": 14085000
+    },
+    {
+      "block": 10,
+      "changes": 8,
+      "direct_first": false,
+      "direct_ns": 11851000,
+      "guard_ns": 15875000
+    },
+    {
+      "block": 11,
+      "changes": 9,
+      "direct_first": false,
+      "direct_ns": 11748000,
+      "guard_ns": 16097000
+    },
+    {
+      "block": 11,
+      "changes": 6,
+      "direct_first": true,
+      "direct_ns": 11746000,
+      "guard_ns": 15322000
+    },
+    {
+      "block": 11,
+      "changes": 3,
+      "direct_first": false,
+      "direct_ns": 11762000,
+      "guard_ns": 14414000
+    },
+    {
+      "block": 11,
+      "changes": 7,
+      "direct_first": false,
+      "direct_ns": 11326000,
+      "guard_ns": 15573000
+    },
+    {
+      "block": 11,
+      "changes": 10,
+      "direct_first": true,
+      "direct_ns": 11351000,
+      "guard_ns": 15878000
+    },
+    {
+      "block": 11,
+      "changes": 1,
+      "direct_first": false,
+      "direct_ns": 11364000,
+      "guard_ns": 13073000
+    },
+    {
+      "block": 11,
+      "changes": 4,
+      "direct_first": true,
+      "direct_ns": 11481000,
+      "guard_ns": 14307000
+    },
+    {
+      "block": 11,
+      "changes": 5,
+      "direct_first": false,
+      "direct_ns": 11488000,
+      "guard_ns": 14638000
+    },
+    {
+      "block": 11,
+      "changes": 0,
+      "direct_first": true,
+      "direct_ns": 11268000,
+      "guard_ns": 12550000
+    },
+    {
+      "block": 11,
+      "changes": 2,
+      "direct_first": true,
+      "direct_ns": 11397000,
+      "guard_ns": 13489000
+    },
+    {
+      "block": 11,
+      "changes": 8,
+      "direct_first": true,
+      "direct_ns": 11512000,
+      "guard_ns": 15424000
+    },
+    {
+      "block": 12,
+      "changes": 2,
+      "direct_first": false,
+      "direct_ns": 11451000,
+      "guard_ns": 13478000
+    },
+    {
+      "block": 12,
+      "changes": 5,
+      "direct_first": true,
+      "direct_ns": 11502000,
+      "guard_ns": 14645000
+    },
+    {
+      "block": 12,
+      "changes": 10,
+      "direct_first": false,
+      "direct_ns": 11513000,
+      "guard_ns": 15959000
+    },
+    {
+      "block": 12,
+      "changes": 8,
+      "direct_first": false,
+      "direct_ns": 11496000,
+      "guard_ns": 15424000
+    },
+    {
+      "block": 12,
+      "changes": 1,
+      "direct_first": true,
+      "direct_ns": 11397000,
+      "guard_ns": 13143000
+    },
+    {
+      "block": 12,
+      "changes": 3,
+      "direct_first": true,
+      "direct_ns": 11421000,
+      "guard_ns": 13977000
+    },
+    {
+      "block": 12,
+      "changes": 0,
+      "direct_first": false,
+      "direct_ns": 11337000,
+      "guard_ns": 12704000
+    },
+    {
+      "block": 12,
+      "changes": 4,
+      "direct_first": false,
+      "direct_ns": 11422000,
+      "guard_ns": 14331000
+    },
+    {
+      "block": 12,
+      "changes": 7,
+      "direct_first": true,
+      "direct_ns": 11526000,
+      "guard_ns": 15214000
+    },
+    {
+      "block": 12,
+      "changes": 6,
+      "direct_first": false,
+      "direct_ns": 11483000,
+      "guard_ns": 15003000
+    },
+    {
+      "block": 12,
+      "changes": 9,
+      "direct_first": true,
+      "direct_ns": 11480000,
+      "guard_ns": 15453000
+    },
+    {
+      "block": 13,
+      "changes": 0,
+      "direct_first": true,
+      "direct_ns": 11226000,
+      "guard_ns": 12840000
+    },
+    {
+      "block": 13,
+      "changes": 9,
+      "direct_first": false,
+      "direct_ns": 11830000,
+      "guard_ns": 15952000
+    },
+    {
+      "block": 13,
+      "changes": 1,
+      "direct_first": false,
+      "direct_ns": 11675000,
+      "guard_ns": 13640000
+    },
+    {
+      "block": 13,
+      "changes": 10,
+      "direct_first": true,
+      "direct_ns": 11714000,
+      "guard_ns": 16349000
+    },
+    {
+      "block": 13,
+      "changes": 2,
+      "direct_first": true,
+      "direct_ns": 11813000,
+      "guard_ns": 14035000
+    },
+    {
+      "block": 13,
+      "changes": 6,
+      "direct_first": true,
+      "direct_ns": 11905000,
+      "guard_ns": 15285000
+    },
+    {
+      "block": 13,
+      "changes": 5,
+      "direct_first": false,
+      "direct_ns": 11781000,
+      "guard_ns": 15087000
+    },
+    {
+      "block": 13,
+      "changes": 4,
+      "direct_first": true,
+      "direct_ns": 11800000,
+      "guard_ns": 14810000
+    },
+    {
+      "block": 13,
+      "changes": 3,
+      "direct_first": false,
+      "direct_ns": 11291000,
+      "guard_ns": 14213000
+    },
+    {
+      "block": 13,
+      "changes": 8,
+      "direct_first": true,
+      "direct_ns": 11530000,
+      "guard_ns": 15639000
+    },
+    {
+      "block": 13,
+      "changes": 7,
+      "direct_first": false,
+      "direct_ns": 11905000,
+      "guard_ns": 15489000
+    },
+    {
+      "block": 14,
+      "changes": 6,
+      "direct_first": false,
+      "direct_ns": 11676000,
+      "guard_ns": 15218000
+    },
+    {
+      "block": 14,
+      "changes": 8,
+      "direct_first": false,
+      "direct_ns": 11693000,
+      "guard_ns": 15366000
+    },
+    {
+      "block": 14,
+      "changes": 2,
+      "direct_first": false,
+      "direct_ns": 11587000,
+      "guard_ns": 13805000
+    },
+    {
+      "block": 14,
+      "changes": 5,
+      "direct_first": true,
+      "direct_ns": 11621000,
+      "guard_ns": 14922000
+    },
+    {
+      "block": 14,
+      "changes": 10,
+      "direct_first": false,
+      "direct_ns": 11740000,
+      "guard_ns": 16221000
+    },
+    {
+      "block": 14,
+      "changes": 3,
+      "direct_first": true,
+      "direct_ns": 11745000,
+      "guard_ns": 14253000
+    },
+    {
+      "block": 14,
+      "changes": 9,
+      "direct_first": true,
+      "direct_ns": 11717000,
+      "guard_ns": 15608000
+    },
+    {
+      "block": 14,
+      "changes": 4,
+      "direct_first": false,
+      "direct_ns": 11641000,
+      "guard_ns": 14500000
+    },
+    {
+      "block": 14,
+      "changes": 0,
+      "direct_first": false,
+      "direct_ns": 11575000,
+      "guard_ns": 12913000
+    },
+    {
+      "block": 14,
+      "changes": 1,
+      "direct_first": true,
+      "direct_ns": 11537000,
+      "guard_ns": 13376000
+    },
+    {
+      "block": 14,
+      "changes": 7,
+      "direct_first": true,
+      "direct_ns": 11646000,
+      "guard_ns": 15385000
+    },
+    {
+      "block": 15,
+      "changes": 1,
+      "direct_first": false,
+      "direct_ns": 11518000,
+      "guard_ns": 13341000
+    },
+    {
+      "block": 15,
+      "changes": 2,
+      "direct_first": true,
+      "direct_ns": 11530000,
+      "guard_ns": 13730000
+    },
+    {
+      "block": 15,
+      "changes": 4,
+      "direct_first": true,
+      "direct_ns": 11610000,
+      "guard_ns": 14496000
+    },
+    {
+      "block": 15,
+      "changes": 3,
+      "direct_first": false,
+      "direct_ns": 11542000,
+      "guard_ns": 14156000
+    },
+    {
+      "block": 15,
+      "changes": 8,
+      "direct_first": true,
+      "direct_ns": 11440000,
+      "guard_ns": 15206000
+    },
+    {
+      "block": 15,
+      "changes": 7,
+      "direct_first": false,
+      "direct_ns": 11639000,
+      "guard_ns": 15510000
+    },
+    {
+      "block": 15,
+      "changes": 5,
+      "direct_first": false,
+      "direct_ns": 11709000,
+      "guard_ns": 15053000
+    },
+    {
+      "block": 15,
+      "changes": 10,
+      "direct_first": true,
+      "direct_ns": 11644000,
+      "guard_ns": 16318000
+    },
+    {
+      "block": 15,
+      "changes": 9,
+      "direct_first": false,
+      "direct_ns": 11716000,
+      "guard_ns": 16034000
+    },
+    {
+      "block": 15,
+      "changes": 0,
+      "direct_first": true,
+      "direct_ns": 11543000,
+      "guard_ns": 13177000
+    },
+    {
+      "block": 15,
+      "changes": 6,
+      "direct_first": true,
+      "direct_ns": 11720000,
+      "guard_ns": 15340000
+    },
+    {
+      "block": 16,
+      "changes": 9,
+      "direct_first": true,
+      "direct_ns": 11301000,
+      "guard_ns": 15538000
+    },
+    {
+      "block": 16,
+      "changes": 2,
+      "direct_first": false,
+      "direct_ns": 11522000,
+      "guard_ns": 13636000
+    },
+    {
+      "block": 16,
+      "changes": 4,
+      "direct_first": false,
+      "direct_ns": 11621000,
+      "guard_ns": 14475000
+    },
+    {
+      "block": 16,
+      "changes": 8,
+      "direct_first": false,
+      "direct_ns": 11591000,
+      "guard_ns": 15549000
+    },
+    {
+      "block": 16,
+      "changes": 0,
+      "direct_first": false,
+      "direct_ns": 11213000,
+      "guard_ns": 12320000
+    },
+    {
+      "block": 16,
+      "changes": 1,
+      "direct_first": true,
+      "direct_ns": 11347000,
+      "guard_ns": 13118000
+    },
+    {
+      "block": 16,
+      "changes": 7,
+      "direct_first": true,
+      "direct_ns": 11500000,
+      "guard_ns": 15316000
+    },
+    {
+      "block": 16,
+      "changes": 3,
+      "direct_first": true,
+      "direct_ns": 11594000,
+      "guard_ns": 14053000
+    },
+    {
+      "block": 16,
+      "changes": 5,
+      "direct_first": true,
+      "direct_ns": 11596000,
+      "guard_ns": 14744000
+    },
+    {
+      "block": 16,
+      "changes": 6,
+      "direct_first": false,
+      "direct_ns": 11560000,
+      "guard_ns": 15054000
+    },
+    {
+      "block": 16,
+      "changes": 10,
+      "direct_first": false,
+      "direct_ns": 11350000,
+      "guard_ns": 15817000
+    },
+    {
+      "block": 17,
+      "changes": 10,
+      "direct_first": true,
+      "direct_ns": 11581000,
+      "guard_ns": 15717000
+    },
+    {
+      "block": 17,
+      "changes": 0,
+      "direct_first": true,
+      "direct_ns": 11448000,
+      "guard_ns": 12932000
+    },
+    {
+      "block": 17,
+      "changes": 9,
+      "direct_first": false,
+      "direct_ns": 11599000,
+      "guard_ns": 15837000
+    },
+    {
+      "block": 17,
+      "changes": 4,
+      "direct_first": true,
+      "direct_ns": 11670000,
+      "guard_ns": 14539000
+    },
+    {
+      "block": 17,
+      "changes": 8,
+      "direct_first": true,
+      "direct_ns": 11660000,
+      "guard_ns": 15552000
+    },
+    {
+      "block": 17,
+      "changes": 3,
+      "direct_first": false,
+      "direct_ns": 11561000,
+      "guard_ns": 14111000
+    },
+    {
+      "block": 17,
+      "changes": 1,
+      "direct_first": false,
+      "direct_ns": 11472000,
+      "guard_ns": 13321000
+    },
+    {
+      "block": 17,
+      "changes": 7,
+      "direct_first": false,
+      "direct_ns": 11570000,
+      "guard_ns": 15328000
+    },
+    {
+      "block": 17,
+      "changes": 6,
+      "direct_first": true,
+      "direct_ns": 11606000,
+      "guard_ns": 14471000
+    },
+    {
+      "block": 17,
+      "changes": 2,
+      "direct_first": true,
+      "direct_ns": 11271000,
+      "guard_ns": 13521000
+    },
+    {
+      "block": 17,
+      "changes": 5,
+      "direct_first": false,
+      "direct_ns": 11484000,
+      "guard_ns": 14670000
+    },
+    {
+      "block": 18,
+      "changes": 10,
+      "direct_first": false,
+      "direct_ns": 11428000,
+      "guard_ns": 15961000
+    },
+    {
+      "block": 18,
+      "changes": 5,
+      "direct_first": true,
+      "direct_ns": 11075000,
+      "guard_ns": 14446000
+    },
+    {
+      "block": 18,
+      "changes": 8,
+      "direct_first": false,
+      "direct_ns": 11642000,
+      "guard_ns": 15543000
+    },
+    {
+      "block": 18,
+      "changes": 2,
+      "direct_first": false,
+      "direct_ns": 11604000,
+      "guard_ns": 13724000
+    },
+    {
+      "block": 18,
+      "changes": 3,
+      "direct_first": true,
+      "direct_ns": 11577000,
+      "guard_ns": 14148000
+    },
+    {
+      "block": 18,
+      "changes": 6,
+      "direct_first": false,
+      "direct_ns": 11630000,
+      "guard_ns": 15105000
+    },
+    {
+      "block": 18,
+      "changes": 0,
+      "direct_first": false,
+      "direct_ns": 11480000,
+      "guard_ns": 13013000
+    },
+    {
+      "block": 18,
+      "changes": 9,
+      "direct_first": true,
+      "direct_ns": 11591000,
+      "guard_ns": 15810000
+    },
+    {
+      "block": 18,
+      "changes": 7,
+      "direct_first": true,
+      "direct_ns": 11665000,
+      "guard_ns": 15356000
+    },
+    {
+      "block": 18,
+      "changes": 1,
+      "direct_first": true,
+      "direct_ns": 11569000,
+      "guard_ns": 13373000
+    },
+    {
+      "block": 18,
+      "changes": 4,
+      "direct_first": false,
+      "direct_ns": 11622000,
+      "guard_ns": 14523000
+    },
+    {
+      "block": 19,
+      "changes": 0,
+      "direct_first": true,
+      "direct_ns": 11555000,
+      "guard_ns": 12967000
+    },
+    {
+      "block": 19,
+      "changes": 3,
+      "direct_first": false,
+      "direct_ns": 11625000,
+      "guard_ns": 14145000
+    },
+    {
+      "block": 19,
+      "changes": 4,
+      "direct_first": true,
+      "direct_ns": 11638000,
+      "guard_ns": 14475000
+    },
+    {
+      "block": 19,
+      "changes": 7,
+      "direct_first": false,
+      "direct_ns": 11710000,
+      "guard_ns": 15342000
+    },
+    {
+      "block": 19,
+      "changes": 8,
+      "direct_first": true,
+      "direct_ns": 11713000,
+      "guard_ns": 15292000
+    },
+    {
+      "block": 19,
+      "changes": 10,
+      "direct_first": true,
+      "direct_ns": 11453000,
+      "guard_ns": 16225000
+    },
+    {
+      "block": 19,
+      "changes": 2,
+      "direct_first": true,
+      "direct_ns": 11650000,
+      "guard_ns": 13991000
+    },
+    {
+      "block": 19,
+      "changes": 9,
+      "direct_first": false,
+      "direct_ns": 12026000,
+      "guard_ns": 16211000
+    },
+    {
+      "block": 19,
+      "changes": 5,
+      "direct_first": false,
+      "direct_ns": 11863000,
+      "guard_ns": 15154000
+    },
+    {
+      "block": 19,
+      "changes": 1,
+      "direct_first": false,
+      "direct_ns": 11728000,
+      "guard_ns": 13674000
+    },
+    {
+      "block": 19,
+      "changes": 6,
+      "direct_first": true,
+      "direct_ns": 11796000,
+      "guard_ns": 15420000
+    },
+    {
+      "block": 20,
+      "changes": 8,
+      "direct_first": false,
+      "direct_ns": 11772000,
+      "guard_ns": 15924000
+    },
+    {
+      "block": 20,
+      "changes": 2,
+      "direct_first": false,
+      "direct_ns": 11711000,
+      "guard_ns": 14063000
+    },
+    {
+      "block": 20,
+      "changes": 10,
+      "direct_first": false,
+      "direct_ns": 11795000,
+      "guard_ns": 16412000
+    },
+    {
+      "block": 20,
+      "changes": 3,
+      "direct_first": true,
+      "direct_ns": 11771000,
+      "guard_ns": 14451000
+    },
+    {
+      "block": 20,
+      "changes": 7,
+      "direct_first": true,
+      "direct_ns": 11781000,
+      "guard_ns": 15668000
+    },
+    {
+      "block": 20,
+      "changes": 0,
+      "direct_first": false,
+      "direct_ns": 11213000,
+      "guard_ns": 13191000
+    },
+    {
+      "block": 20,
+      "changes": 4,
+      "direct_first": false,
+      "direct_ns": 11593000,
+      "guard_ns": 14368000
+    },
+    {
+      "block": 20,
+      "changes": 9,
+      "direct_first": true,
+      "direct_ns": 11459000,
+      "guard_ns": 15776000
+    },
+    {
+      "block": 20,
+      "changes": 1,
+      "direct_first": true,
+      "direct_ns": 11416000,
+      "guard_ns": 13255000
+    },
+    {
+      "block": 20,
+      "changes": 5,
+      "direct_first": true,
+      "direct_ns": 11584000,
+      "guard_ns": 14759000
+    },
+    {
+      "block": 20,
+      "changes": 6,
+      "direct_first": false,
+      "direct_ns": 11528000,
+      "guard_ns": 15026000
+    }
+  ]
+}
