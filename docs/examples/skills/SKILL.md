@@ -1162,32 +1162,29 @@ A configured price does not by itself establish resource availability.
 
 ## Active Structured Plate Routes
 
-Current active single-Plate routes:
+Use the live inventory to find a specific Structured Plate™. The examples below cover only part of the collection.
+
+1. Resolve the intended Plate with the free [RRIP resolver](https://www.robbiegeorgephotography.com/api/v2/rrip/resolve). Check for one match and use the full `plate.id`. A successful lookup establishes identity only.
+2. In the [AI catalog](https://www.robbiegeorgephotography.com/.well-known/ai-catalog.json), find the entry in `catalog.items` with that exact `canonicalPlateId`, `accessClass` equal to `single-plate`, `routeStatus` equal to `active`, and `requiresPayment` set to `true`. Use its published `url` exactly as written. The `canonicalAuthority` URL points to the public source.
+3. In the [pricing manifest](https://www.robbiegeorgephotography.com/.well-known/x402-pricing.json), find the entry in `retrievalTiers` whose `accessClass` is `single-plate`. Confirm the URL uses the official HTTPS origin `https://www.robbiegeorgephotography.com` and its exact path appears in `activeRoutes`. If the records conflict, stop and check public discovery again.
+4. Send an unsigned `GET` with `Accept: application/json` to that URL. Inspect the current HTTP 402 response and its `PAYMENT-REQUIRED` header. Check the resource URL, network, asset contract, recipient, amount and tier against the intended purchase and trusted payment settings. Stop on any mismatch. A quote alone never authorizes payment.
+
+### Examples of active routes
 
     https://www.robbiegeorgephotography.com/v1/plates/item/commercial-data-license-plate
     https://www.robbiegeorgephotography.com/v1/plates/item/commercial-intelligence-pricing-plate
     https://www.robbiegeorgephotography.com/v1/plates/item/robbie-george-biography-plate
+    https://www.robbiegeorgephotography.com/v1/plates/item/chemical-signaling-plate
+    https://www.robbiegeorgephotography.com/v1/plates/item/bioelectric-systems%23plant-electrophysiology-plate
+    https://www.robbiegeorgephotography.com/v1/plates/item/information-systems-in-nature%23signal-propagation-plate
 
-Structured Plate configuration:
+Different families can share a short name. Keep the published `%23` in a qualified retrieval URL. For example, the last URL identifies `information-systems-in-nature#signal-propagation-plate`. A literal `#` would leave the second part out of the HTTP request. Encoding `%23` again would change the identifier.
 
-    Access class: single-plate
-    Price: 0.25 USDC
-    Atomic units: 250000
-    Route status: active for registered and validated payloads
+### Latest documented check
 
-Verified challenge behavior for all three active Structured Plate routes:
+On December 27, 2026, all 87 listed single-plate URLs returned HTTP 402 for unsigned JSON requests. Each offer specified 250000 atomic units (0.25 USDC) on Base (`eip155:8453`). The check stopped before payment. Use the live manifest and the current resource response for future requests.
 
-    STATUS: 402
-    AMOUNT: 250000
-    TIER: single-plate
-    PAYMENT REQUIRED: true
-    RESULT: PASS
-
-Agents MUST treat only Plates with registered and validated complete payloads as payable.
-
-Unknown Plate identifiers return `404` without a payment challenge.
-
-Known Plates without registered complete payloads return `409` without a payment challenge.
+Agents MUST treat only Plates with registered and validated complete payloads as payable. A 404 or 409 response requires no payment. Follow the failure handling guidance below before choosing another URL.
 
 ## Retrieval Rights Boundary
 
@@ -1277,12 +1274,13 @@ If an individual Structured Plate route returns `404`:
 2. Do not authorize or attempt payment.
 3. Return to public discovery to resolve the correct canonical Plate identifier.
 
-If an individual Structured Plate route returns `409`:
+If an individual Structured Plate route returns `409`, stop without paying and read the response `code`.
 
-1. Treat the Plate as known but not currently payable.
-2. Do not authorize or attempt payment.
-3. Explain that its complete structured payload has not yet been registered.
-4. Do not substitute a broader or more expensive resource without explicit authorization.
+- `PLATE_ID_AMBIGUOUS` means the short name identifies multiple Plates. Match the intended family and full ID against the returned candidates. Ask for clarification if the choice is unclear. Use the matching catalog entry for a fresh unsigned check.
+- `PLATE_PAYLOAD_NOT_REGISTERED` means the Plate is known and the complete structured payload is unavailable. Offer the public source or family preview when available.
+- For any other conflict, report the returned error. Do not infer registration status from HTTP 409 alone.
+
+Do not substitute a broader or more expensive resource without explicit authorization.
 
 A failed premium-resource retrieval does not mean the public MCP server, AI Catalog, or public discovery layer has failed.
 
